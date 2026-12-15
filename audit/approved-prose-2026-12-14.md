@@ -38,3 +38,7 @@ The following are not new. The two-block construction, its block algebra, the re
 2. Version: mirror the two most recent releases and start at 1.0.0.
 3. The working note cites neither Verheiden nor de Launey–Levin; the paper will add both (Young cites de Launey–Levin).
 4. Your own releases: Young's paper cites Kolpakov, not your base-two paper. Your base-two bound is conditional on GRH and concerns Hadamard orders, not exact packets, so I don't plan to cite it unless you want a remark.
+
+## Revision approved 14 December 2026 (after the claims and proof audits)
+
+The author approved: "deficit" defined in the abstract's first sentence; the forced term attributed to "the residue condition of his lemma"; "however the primes are chosen"; the Beder sentence dropped from the abstract; in *What is new*, the Verheiden sentence cited to his thesis as cited by Diakin with "$n-8$ rows need not", "two of its inputs, which lets the core grow", the Core size bullet moved after Primes as a consequence, and Young's window condition quoted as $H/\varphi(q)\ge x^{7/12+\varepsilon}$.
