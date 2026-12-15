@@ -191,8 +191,13 @@ lemma paley20_entries :
 /-- Every entry below the diagonal is `±1`. -/
 lemma paley20_lower_sign :
     ∀ a c : Fin 20, c.val < a.val → paley20 a c = 1 ∨ paley20 a c = -1 := by
+  have aux : ∀ a c : Fin 20, ¬ (c.val < a.val) ∨ paley20c a c = 1 ∨ paley20c a c = -1 := by
+    decide +kernel
+  intro a c h
   rw [paley20_eq]
-  decide +kernel
+  rcases aux a c with h' | h'
+  · exact absurd h h'
+  · exact h'
 
 lemma paley20c_cols :
     ∀ c c' : Fin 20, ∑ r, paley20c r c * paley20c r c' = if c = c' then 20 else 0 := by
