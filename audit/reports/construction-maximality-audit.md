@@ -4,7 +4,7 @@ STAGE: PROOF-AUDIT
 VERDICT: VERIFIED  
 CLAIM: For each fixed positive $\epsilon$ and all sufficiently large multiples of four $n$, set $B=n^{2/3}(\log n)^\epsilon$. At least $c_\epsilon n^{1/3}(\log n)^{\epsilon-1}$ distinct integers $r\in[n-B,n)$ admit a maximal orthogonal sign family of size $r$ at length $n$ and a second orthogonal sign family of size at least $r+B/10$ at that length. Here $c_\epsilon>0$. Maximal means no additional orthogonal sign row.
 
-EXPOSURE: The sealed [initial](initial.md) has SHA-256 `ab9a2825a0923e8e96e51e9724766ec4c9338ae60625b5363bdb05b91c58715d`. I then read [the proof](../maximal-two-thirds.md) at SHA-256 `37664e975f8e35843b1e5eaca3620e92bd6ae9dca0685376c1f8737bac1867a6`, existence.md, obstruction-audit.md, seed.mjs, checks.txt, and the local Young v1 TeX at SHA-256 `df8b5a839849667681e98c2bf1eac80c990060ce8014cbf604d01967ae4cd1c0`. All four inputs listed in [the manifest](input.sha256) passed SHA-256 verification. I checked the public papers linked below using web.run. Local tools were shell, shasum and Node.
+EXPOSURE: The sealed [initial](initial.md) has SHA-256 `ab9a2825a0923e8e96e51e9724766ec4c9338ae60625b5363bdb05b91c58715d`. I then read `the proof` (working-note path; frozen copy in `audit/inputs/`) at SHA-256 `37664e975f8e35843b1e5eaca3620e92bd6ae9dca0685376c1f8737bac1867a6`, existence.md, obstruction-audit.md, seed.mjs, checks.txt, and the local Young v1 TeX at SHA-256 `df8b5a839849667681e98c2bf1eac80c990060ce8014cbf604d01967ae4cd1c0`. All four inputs listed in `the manifest` (working-note path; frozen copy in `audit/inputs/`) passed SHA-256 verification. I checked the public papers linked below using web.run. Local tools were shell, shasum and Node.
 
 ## Evidence and dependencies
 
