@@ -179,7 +179,7 @@ lemma coeffs_sign {h t : ℕ} (ht : 0 < t) {v₀ v₁ : Fin t → ℤ} (hv₀ : 
       (v₁ ⬝ᵥ fun b => x (i, b)) = t * a₁ ∧
       ((a₁ = 0 ∧ (a₀ = 1 ∨ a₀ = -1)) ∨ (a₀ = 0 ∧ (a₁ = 1 ∨ a₁ = -1))) := by
     intro i
-    obtain ⟨σ, hσ, e1⟩ := agree_sum (hx (i, b)) (h₀ := hv₀ b) (h1 := hb.symm) (hV' i b)
+    obtain ⟨σ, hσ, e1⟩ := agree_sum (hx (i, b)) (hv₀ b) hb.symm (hV' i b)
     obtain ⟨σ', hσ', e2⟩ := disagree_sum (hx (i, b')) (hv₀ b') (by linarith) (hV' i b')
     have hc := coeff_cases ht hσ hσ' e1 e2
     rcases hc with ⟨h1, h2 | h2⟩ | ⟨h1, h2 | h2⟩
@@ -314,7 +314,8 @@ lemma const_mod2_of_T {h : ℕ} {T : Matrix (Fin h) (Fin h) ℤ} {μ : ℤ}
     have h1 : (Tb *ᵥ fun _ : Fin h => c) j = c := by
       simp only [Matrix.mulVec, dotProduct]
       rw [← Finset.sum_mul, hrow j, one_mul]
-    simp only [Pi.sub_apply, Pi.zero_apply, h1, hconst j, hcdef, sub_self]
+    show (Tb *ᵥ ab) j - (Tb *ᵥ fun _ : Fin h => c) j = 0
+    rw [h1, hconst j, ← hcdef, sub_self]
   have hw0 : (ab - fun _ => c) = 0 := by
     have := congrArg (fun v => Tbᵀ *ᵥ v) hw
     simpa [Matrix.mulVec_mulVec, hTbT] using this

@@ -155,10 +155,11 @@ lemma hB_s {s k : ℕ} {B : ℤ} (a : Fin s ↪ F) (hW : WeilBound a B) (hsk : s
   have hpc : pairCount s ≤ pairCount k := by
     unfold pairCount
     omega
+  have hmem0 : (∅ : Finset (Fin s)) ∈ smallSets s := by simp [smallSets]
+  have hpos : 1 ≤ (smallSets s).card := Finset.card_pos.mpr ⟨∅, hmem0⟩
   by_cases hs : s = 0
   · subst hs
     have h1 : (smallSets 0).card = 1 := by
-      have hpos : 1 ≤ (smallSets 0).card := Finset.card_pos.mpr ⟨∅, by simp [smallSets]⟩
       have : pairCount 0 = 1 := by simp [pairCount]
       omega
     rw [h1]
@@ -182,8 +183,11 @@ lemma group_positions {k : ℕ} (p' : Fin k → F) (coef : Fin k → ℚ) :
         = ∑ l, u l * (quadraticChar F (q - a l) : ℚ) := by
   classical
   obtain ⟨Pm, hPm⟩ : ∃ Pm : Finset F, Pm = Finset.univ.image p' := ⟨_, rfl⟩
-  have hmem : ∀ i, p' i ∈ Pm := fun i => by
-    rw [hPm]; exact Finset.mem_image_of_mem _ (Finset.mem_univ i)
+  have hP : ∀ y, y ∈ Pm ↔ ∃ i, p' i = y := by
+    intro y
+    rw [hPm]
+    simp
+  have hmem : ∀ i, p' i ∈ Pm := fun i => (hP _).mpr ⟨i, rfl⟩
   obtain ⟨σ, hσ⟩ : ∃ σ : Fin k → Fin Pm.card,
       ∀ i, (Pm.equivFin.symm (σ i)).1 = p' i :=
     ⟨fun i => Pm.equivFin ⟨p' i, hmem i⟩, fun i => by simp⟩
@@ -196,9 +200,7 @@ lemma group_positions {k : ℕ} (p' : Fin k → F) (coef : Fin k → ℚ) :
   · ext y
     constructor
     · rintro ⟨l, rfl⟩
-      have : (Pm.equivFin.symm l).1 ∈ Pm := (Pm.equivFin.symm l).2
-      rw [hPm, Finset.mem_image] at this
-      obtain ⟨i, _, hi⟩ := this
+      obtain ⟨i, hi⟩ := (hP _).mp (Pm.equivFin.symm l).2
       exact ⟨i, hi⟩
     · rintro ⟨i, rfl⟩
       exact ⟨σ i, hσ i⟩
@@ -309,6 +311,7 @@ lemma zz_orth (D : RData F ι M r k) {x : ι → ℤ} (hxA : ∀ i, D.A' i ⬝�
         simp
       · intro h'
         exact absurd (Finset.mem_univ i) h'
+    have hn0 : (Fintype.card ι : ℚ) ≠ 0 := D.card_pos'
     rw [h1, dotProduct_comm (D.d i) x, sub_eq_zero]
     unfold RData.cc
     first
