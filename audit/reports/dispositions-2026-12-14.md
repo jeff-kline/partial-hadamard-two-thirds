@@ -29,3 +29,16 @@ Locators confirmed: Young Lemma 2, Section 2 "Choice of primes", $t\asymp n^{1/4
 | P1: "deficit" undefined in the README and abstract | Proposed to the author with the abstract revision |
 | P2: "process-separated AI reviews" | No change: standard release text |
 | M3, M4, M6, O3, O4 | No change, or covered by the abstract proposal |
+
+## Cold proof audit of Theorem 3 and the sharper Corollary 2 (commit 0fc908f)
+
+Verdict: VERIFIED for both. The auditor checked the block types against Young's array $S=I_{2q}\otimes Z+\sum_U U\otimes H_U\otimes V_U$: every $t\times t$ block is $\pm C$ or $\pm RC$ with $C$ among $D_0$, $Q_0$, $Q_1$ and the $L_\nu$, with no permutation inside the Paley index; $R$ times a Paley block is a Paley block; $RD_0$ is covered by the energy count. The Paley-run lemma was checked numerically at $P=65537$ ($s=3,4$). No reliance on $D\le L^{\varepsilon/2}$ remains.
+
+| Finding | Disposition |
+| --- | --- |
+| $N\le k^2$ fails at $k=1$ | Fixed: $N\le2k^2$ |
+| The proof uses only $P\ge Y$; the second prime range also works | Fixed: sentence added at the end of the proof |
+| The constant can be stated as $1/4$ | Fixed in Theorem 3 |
+| The dimension step allows $k=o(\sqrt P)$; only independence limits $k$ to $P^{1/4}$ | Remark added |
+| Section 1 wording "wherever those rows meet Paley blocks" | Fixed |
+| Abstract and README still give the old count | To the author with the Theorem 3 prose |
