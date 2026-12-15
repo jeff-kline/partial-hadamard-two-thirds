@@ -1,6 +1,6 @@
-# Prose draft for Theorem 3 and the sharper Corollary 2, 14 December 2026
+# Approved prose for Theorem 3 and the sharper Corollary 2, 14 December 2026
 
-Not approved. To be shown to the author after the cold audit and the prior-art check of Theorem 3.
+Approved by the author on 14 December 2026 ("approved."), after the cold audit and the prior-art check of Theorem 3.
 
 ## Abstract: last two sentences, replacing "Finally, ... is known."
 
