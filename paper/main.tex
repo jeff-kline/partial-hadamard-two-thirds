@@ -35,7 +35,7 @@ A partial Hadamard matrix of length $n$ is a set of mutually orthogonal $\pm1$ r
 \end{abstract}
 
 \section{Introduction}
-How many mutually orthogonal $\pm1$ rows can we choose when their length $n$ is prescribed? Write $R(n)$ for the largest possible number. When $4\mid n$, the Hadamard conjecture predicts $R(n)=n$. De Launey and Levin~\cite[Theorem~A]{dll} deduced from~\cite{dg,gs} that $R(n)\ge n/2-O_\eps(n^{113/132+\eps})$. Young~\cite{young} proved $n-R(n)=O(n^{3/4})$. We modify his construction and determine the best possible exponent for its two-block branch. Throughout, $\log$ is the natural logarithm and $L=\log n$.
+How many mutually orthogonal $\pm1$ rows can we choose when their length $n$ is prescribed? Write $R(n)$ for the largest possible number. When $4\mid n$, the Hadamard conjecture predicts $R(n)=n$. De Launey and Levin~\cite[Theorem~A]{dll} deduced from~\cite{dg,gs} that $R(n)\ge n/2-O_\eps(n^{113/132+\eps})$. Young~\cite{young} proved $n-R(n)=O(n^{3/4})$. We modify his construction and determine the exponent of its two-block branch. Throughout, $\log$ is the natural logarithm and $L=\log n$.
 
 \begin{theorem}\label{main}
 For every fixed $\eps>0$ and every sufficiently large multiple of four $n$,
@@ -48,7 +48,7 @@ In Young's two-block branch with the Gram formula and residue condition of~\cite
 Section~\ref{sec:loglog} replaces $(\log n)^\eps$ with a factor growing more slowly than every fixed iterated logarithm. The lower bound concerns the rows produced by a specified construction. It places no restriction on how close $R(n)$ can be to $n$. It explains why a better prime estimate alone cannot push this construction below the exponent $2/3$.
 
 \sub{Maximal sets of many sizes}
-Call a set of orthogonal sign rows \emph{maximal} if no further sign row is orthogonal to them all. A maximal set can have fewer than $R(n)$ rows. This question goes back at least to Beder~\cite{beder}; see also~\cite{bk}. Verheiden~\cite{verheiden} proved that every set of $n-7$ orthogonal sign rows of length $n$ extends to a Hadamard matrix, so a maximal set that is not a Hadamard matrix has at most $n-8$ rows. Diakin's maximal $28\times36$ array~\cite[Theorem~1]{diakin} shows that $n-8$ occurs. Put $B=n^{2/3}L^\eps$.
+Call a set of orthogonal sign rows \emph{maximal} if no further sign row is orthogonal to them all. A maximal set can have fewer than $R(n)$ rows. Maximal sets of orthogonal sign rows were studied by Beder~\cite{beder} and by Bulutoglu and Kaziska~\cite{bk}. By Verheiden's completion theorem~\cite[Theorem~9.1]{verheiden-thesis}, as cited by Diakin~\cite[p.~2]{diakin}, a set of $n-7$ orthogonal sign rows of length $n$ always extends to a Hadamard matrix; see also~\cite{verheiden}. Diakin's maximal $28\times36$ array~\cite[Theorem~1]{diakin} shows that $n-8$ rows need not. Put $B=n^{2/3}L^\eps$.
 
 \begin{corollary}\label{count}
 For every fixed $\eps>0$ there is $c_\eps>0$ such that, at every sufficiently large multiple of four $n$, at least $c_\eps n^{1/3}L^{\eps-1}$ distinct integers $r$ in $[n-B,n)$ occur as sizes of maximal sets with $R(n)\ge r+B/10$.
@@ -57,19 +57,19 @@ For every fixed $\eps>0$ there is $c_\eps>0$ such that, at every sufficiently la
 In particular the larger comparison sets exist even when a square Hadamard matrix at that length is unavailable. At lengths $n\equiv4\bmod8$ we also determine the number of sizes attainable by the specified prime construction up to a factor $L^{o(1)}$ (Section~\ref{sec:method-count}).
 
 \sub{What changes in Young's construction}
-Young's array is a square core $S$ of order $th$ followed by two blocks cut from Hadamard matrices of orders $s_0,s_1$ (Section~\ref{sec:limit}). He builds the core from Walsh and Paley blocks, a residue construction~\cite[Lemma~2]{young}, anticommuting binary families and greedy lists of sign polynomials. He takes $t\asymp n^{1/4}$ and an auxiliary power of two $K\asymp n^{1/32}$, and finds one prime in every required window by the theorem of Thorner and Zaman~\cite{tz}. We keep the construction and change three of its inputs.
+Young's array is a square core $S$ of order $th$ followed by two blocks cut from Hadamard matrices of orders $s_0,s_1$ (Section~\ref{sec:limit}). He builds the core from Walsh and Paley blocks, a residue construction~\cite[Lemma~2]{young}, anticommuting binary families and greedy lists of sign polynomials. He takes $t\asymp n^{1/4}$ and an auxiliary power of two $K\asymp n^{1/32}$, and finds one prime in every required window by the theorem of Thorner and Zaman~\cite{tz}. We keep the construction and change two of its inputs, which lets its core grow.
 \begin{itemize}
 \item \emph{Lists.} Kolpakov's exact packets~\cite{kolpakov} replace Young's greedy lists. Each list then has $o(k)$ words, so $K=4^k$ can be taken of size $L^{o(1)}$.
-\item \emph{Core size.} The first prime $P$, and with it $t=4P$, is of order $n^{1/3}L^{-\eps}$.
-\item \emph{Primes.} The second prime must then lie in a window of length $x^{1/2+o(1)}$ near $x\asymp n^{2/3}$, shorter than the windows the theorem of Thorner and Zaman handles. We fix only its residue class and average over the first prime. By Koukoulopoulos's theorem on primes in almost all short arithmetic progressions~\cite[Theorem~1.3]{kouk}, all but $o(Y/L)$ of the candidates $P$ near $Y=n^{1/3}L^{-\eps}$ have a suitable second prime.
+\item \emph{Primes.} With the larger core described below, the second prime must lie in a window of length $x^{1/2+o(1)}$ near $x\asymp n^{2/3}$, shorter than Young's use of the theorem of Thorner and Zaman allows: for windows of length $H$ and modulus $q$ it needs $H/\varphi(q)\ge x^{7/12+\eps}$. We fix only its residue class and average over the first prime. By Koukoulopoulos's theorem on primes in almost all short arithmetic progressions~\cite[Theorem~1.3]{kouk}, all but $o(Y/L)$ of the candidates $P$ near $Y=n^{1/3}L^{-\eps}$ have a suitable second prime.
 \end{itemize}
+Together these let the first prime $P$, and with it $t=4P$, be of order $n^{1/3}L^{-\eps}$.
 Everything else, including the block algebra and the residue construction, is Young's, with the new parameters checked in Sections~\ref{sec:primes} and~\ref{sec:widths}.
 
 \sub{Outline}
 A compulsory term in Young's Gram formula limits his block size (Section~\ref{sec:limit}). Short lists of sign polynomials and averaging over the first prime let us approach that limit (Sections~\ref{sec:primes} and~\ref{sec:widths}). An argument modulo two rules out another row when $n/4$ is odd (Section~\ref{sec:maximal}). A separate construction handles large powers of two (Section~\ref{sec:all}). Section~\ref{sec:loglog} sharpens the extra factor, and Section~\ref{sec:remarks} collects two remarks.
 
 \subsection{Earlier work and credit}
-Young's paper~\cite{young} (also~\cite{young-hex}) introduced the two-block construction, its Gram identity, the residue construction of its Lemma~2, the anticommuting families and the appended Hadamard blocks; all are used here. Kolpakov~\cite{kolpakov} constructed the exact packets and the Hadamard orders of large $2$-adic valuation used in Sections~\ref{sec:primes} and~\ref{sec:all}; Young also cites Kolpakov~\cite{kolpakov}. Koukoulopoulos~\cite{kouk} proved the estimate for primes in almost all short arithmetic progressions used in Section~\ref{sec:primes}. Beder~\cite{beder} and Bulutoglu and Kaziska~\cite{bk} studied maximal sets of orthogonal sign rows; Verheiden~\cite{verheiden} proved the completion theorem quoted above, and Diakin~\cite{diakin} exhibited a maximal $28\times36$ array. A public repository on completing partial Hadamard matrices~\cite{frames} gives a $16\times24$ array that needs three exchanges of rows, and another~\cite{padding} proves an obstruction to compressing residual classes for Young's construction, which concerns a different completion test. We did not find Theorem~\ref{main}, its lower bound for Young's construction, or Corollary~\ref{count} in the sources we searched. We make no claim that the $18\times32$ array of Section~\ref{sec:all} is new.
+Young's paper~\cite{young} (also~\cite{young-hex}) introduced the two-block construction, its Gram identity, the residue construction of its Lemma~2, the anticommuting families and the appended Hadamard blocks; all are used here. Kolpakov~\cite{kolpakov} constructed the exact packets and the Hadamard orders of large $2$-adic valuation used in Sections~\ref{sec:primes} and~\ref{sec:all}; Young also cites Kolpakov~\cite{kolpakov}. Koukoulopoulos~\cite{kouk} proved the estimate for primes in almost all short arithmetic progressions used in Section~\ref{sec:primes}. Beder~\cite{beder} and Bulutoglu and Kaziska~\cite{bk} studied maximal sets of orthogonal sign rows; Verheiden~\cite{verheiden-thesis,verheiden} proved the completion theorem quoted above, and Diakin~\cite{diakin} exhibited a maximal $28\times36$ array. A public repository on completing partial Hadamard matrices~\cite{frames} gives a $16\times24$ array that needs three exchanges of rows, and another~\cite{padding} proves an obstruction to compressing residual classes for Young's construction, which concerns a different completion test. We did not find Theorem~\ref{main}, its lower bound for Young's construction, or Corollary~\ref{count} in the sources we searched. We make no claim that the $18\times32$ array of Section~\ref{sec:all} is new.
 
 \section{Why the construction stops at two thirds}\label{sec:limit}
 Suppose a sign matrix $S$ of order $th$ is the square part of Young's construction. For orthogonal sign columns $v_0,v_1$ of length $t$ let $Q_j=v_jv_j\Tr$. The two appended blocks have widths $s_j\ge h$. If $P_j$ consists of $h$ rows of a Hadamard matrix of order $s_j$, the identities
@@ -89,7 +89,7 @@ Write $n=4m$, $g=2^k$, $K=g^2$ and $D_0=Q_0-2I_t$. In the branch $\nu_2(m)<k/2$,
 \[
       dD_0^2+B_0Q_0^2+B_1Q_1^2+4K\sum_\nu l_\nu L_\nu^2.
 \]
-All coefficients are nonnegative integers, the matrices are symmetric, and $d\equiv m\bmod 32K$. Hence $d\ge1$. Testing on $v_0/\sqrt t$ gives $\delta\ge(t-2)^2$. Combining with~\eqref{eq:two} gives $2n\le\delta(\sqrt\delta+4)\le(\sqrt\delta+4/3)^3$. This proves the lower bound in Theorem~\ref{main}. In Young's explicit formula $B_0\ge K$, so even $\delta\ge Kt^2$ holds there.
+All coefficients are nonnegative integers, the matrices are symmetric, and $d\equiv m\bmod 32K$. Since $\nu_2(m)<k/2<\nu_2(32K)$, $32K$ does not divide $m$. Hence $d\ge1$. Testing on $v_0/\sqrt t$ gives $\delta\ge(t-2)^2$. Combining with~\eqref{eq:two} gives $2n\le\delta(\sqrt\delta+4)\le(\sqrt\delta+4/3)^3$. This proves the lower bound in Theorem~\ref{main}. In Young's explicit formula $B_0\ge K$, so even $\delta\ge Kt^2$ holds there.
 
 \sub{Changing the multiplicities cannot remove the obstruction}
 At $n\equiv4\bmod8$ the same bound follows from the individual block types even if the recipe for their counts is discarded. Here $t=4P$, $s_0$ is even, $v_j=f_j\otimes\ones_P$ for the four Walsh columns $f_j$ of order four, $f_0=\ones_4$, and $F_j=f_j f_j\Tr$. Write $J$ for the all-ones matrix of order $P$ and $U$ for Young's symmetric Paley matrix with $U\ones_P=0$. Besides $D_0$ the blocks are
@@ -173,7 +173,7 @@ At fixed $P$ different choices of $s_1$ give distinct deficits. For different $P
 distinct sizes. This proves Corollary~\ref{count} for $D\le L^{\eps/2}$.
 
 \subsection{Large powers of two}\label{sec:large}
-Otherwise $W\mid n/32$ for large $n$. Take a Hadamard matrix $H$ of order $n/32$ by~\cite{kolpakov}. The following decimal masks describe the rows of a maximal $18$ by $32$ matrix $E$, one bit per entry with ones encoding minus signs.
+Otherwise $W\mid n/32$ for large $n$. Take a Hadamard matrix $H$ of order $n/32$ by~\cite[equation~(2) and Lemma~5]{kolpakov} at length $n/(32W)$. The following decimal masks describe the rows of a maximal $18$ by $32$ matrix $E$, one bit per entry with ones encoding minus signs.
 \begin{center}\small\ttfamily
 \begin{tabular}{rrr}
 0&65535&1846784684\\
@@ -216,7 +216,7 @@ AI assisted the derivations, the computer verification, the literature search an
 \bibitem{beder} J.~H. Beder, Conjectures about Hadamard matrices, \emph{J. Statist. Plann. Inference} \textbf{72} (1998), 7--14. \href{https://doi.org/10.1016/S0378-3758(98)00020-2}{doi:10.1016/S0378-3758(98)00020-2}.
 \bibitem{bk} D.~A. Bulutoglu and D.~M. Kaziska, A counterexample to Beder's conjectures about Hadamard matrices, \emph{J. Statist. Plann. Inference} \textbf{139} (2009), 3381--3383. \href{https://doi.org/10.1016/j.jspi.2009.02.003}{doi:10.1016/j.jspi.2009.02.003}.
 \bibitem{dg} W.~de Launey and D.~M. Gordon, A comment on the Hadamard conjecture, \emph{J. Combin. Theory Ser.~A} \textbf{95} (2001), 180--184. \href{https://doi.org/10.1006/jcta.2000.3155}{doi:10.1006/jcta.2000.3155}.
-\bibitem{dll} W.~de Launey and D.~A. Levin, A Fourier-analytic approach to counting partial Hadamard matrices, \href{https://arxiv.org/abs/1003.4003}{arXiv:1003.4003} (2010).
+\bibitem{dll} W.~de Launey and D.~A. Levin, A Fourier-analytic approach to counting partial Hadamard matrices, \emph{Cryptogr. Commun.} \textbf{2} (2010), 307--334. \href{https://doi.org/10.1007/s12095-010-0033-z}{doi:10.1007/s12095-010-0033-z}; \href{https://arxiv.org/abs/1003.4003}{arXiv:1003.4003}.
 \bibitem{diakin} V.~Diakin, Three signed Hadamard blocks: exact extension maxima and structural rigidity of equivalence classes, \href{https://hexagonmath.org/abs/2612.00559}{hexagon:2612.00559v1} (2026).
 \bibitem{frames} Completion and repair of Hadamard frames, GitHub repository \href{https://github.com/L-iet/HadamardCompletionTheory}{L-iet/HadamardCompletionTheory} (2026).
 \bibitem{gs} S.~W. Graham and I.~E. Shparlinski, On RSA moduli with almost half of the bits prescribed, \emph{Discrete Appl. Math.} \textbf{156} (2008), 3150--3154. \href{https://doi.org/10.1016/j.dam.2007.12.012}{doi:10.1016/j.dam.2007.12.012}.
@@ -224,8 +224,9 @@ AI assisted the derivations, the computer verification, the literature search an
 \bibitem{kouk} D.~Koukoulopoulos, Primes in short arithmetic progressions, \emph{Int. J. Number Theory} \textbf{11} (2015), 1499--1521. \href{https://doi.org/10.1142/S1793042115400035}{doi:10.1142/S1793042115400035}.
 \bibitem{padding} Hadamard conjecture: a padding obstruction to residual-type compression, GitHub repository \href{https://github.com/1337isnot1337/solved-conjectures/blob/HEAD/results/hadamard-sparse-cut-certificates/PADDING-OBSTRUCTION.md}{1337isnot1337/solved-conjectures} (2026).
 \bibitem{paley} R.~E.~A.~C. Paley, On orthogonal matrices, \emph{J. Math. Phys.} \textbf{12} (1933), 311--320. \href{https://doi.org/10.1002/sapm1933121311}{doi:10.1002/sapm1933121311}.
-\bibitem{tz} J.~Thorner and A.~Zaman, Refinements to the prime number theorem for arithmetic progressions, \emph{Math. Z.} \textbf{306} (2024), article 54. \href{https://arxiv.org/abs/2108.10878}{arXiv:2108.10878}.
+\bibitem{tz} J.~Thorner and A.~Zaman, Refinements to the prime number theorem for arithmetic progressions, \emph{Math. Z.} \textbf{306} (2024), article 54. \href{https://doi.org/10.1007/s00209-023-03414-3}{doi:10.1007/s00209-023-03414-3}.
 \bibitem{verheiden} E.~Verheiden, Integral and rational completions of combinatorial matrices, \emph{J. Combin. Theory Ser.~A} \textbf{25} (1978), 267--276. \href{https://doi.org/10.1016/0097-3165(78)90019-5}{doi:10.1016/0097-3165(78)90019-5}.
+\bibitem{verheiden-thesis} E.~Verheiden, \emph{Arithmetical properties of combinatorial matrices}, PhD thesis, California Institute of Technology, Theorem~9.1 (as cited in~\cite{diakin}).
 \bibitem{young} C.~Young, An asymptotic form of the Hadamard conjecture, \href{https://arxiv.org/abs/2612.12372v1}{arXiv:2612.12372v1} (2026).
 \bibitem{young-hex} C.~Young, An asymptotic form of the Hadamard conjecture, \href{https://hexagonmath.org/abs/2612.00752}{hexagon:2612.00752v1} (2026).
 \end{thebibliography}

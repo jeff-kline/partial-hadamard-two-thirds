@@ -1,6 +1,6 @@
 # Prior work and credit
 
-Status: P1 PARTIAL. The targeted searches of 14 December 2026 found no earlier statement of Theorem 1 (the bound $n-R(n)\le n^{2/3}(\log n)^\varepsilon$ and the lower bound for Young's construction) or of Corollary 2. They were run by a process-separated AI agent and are recorded in [the priority review](reports/priority-2026-12-14.md) and the raw query results in [`search/`](search/). The pre-publication rescan required by the release standard is pending.
+Status: P1 PARTIAL. The targeted searches of 14 December 2026 found no earlier statement of Theorem 1 (the bound $n-R(n)\le n^{2/3}(\log n)^\varepsilon$ and the lower bound for Young's construction) or of Corollary 2. They were run by a process-separated AI agent and are recorded in [the priority review](reports/priority-2026-12-14.md) and the raw query results in [`search/`](search/). The pre-publication rescan of 14 December 2026 ([log](P1-SEARCH-LOG.md), 88 entries) found no overlapping work and no second version of Young's paper on arXiv, Hexagon or aiXiv; Young had no citations in OpenAlex. Semantic Scholar and OpenAlex relevance searches were rate-limited and are logged as NOT PERFORMED; papers citing Kolpakov could not be listed; the Hexagon feed covered only its newest 50 items; Google Scholar, zbMATH, MathSciNet and journal sites were not searched.
 
 ## Starting point
 
