@@ -189,7 +189,8 @@ lemma paley20_entries :
   decide +kernel
 
 /-- Every entry below the diagonal is `±1`. -/
-lemma paley20_lower_sign : ∀ a c : Fin 20, c < a → paley20 a c = 1 ∨ paley20 a c = -1 := by
+lemma paley20_lower_sign :
+    ∀ a c : Fin 20, c.val < a.val → paley20 a c = 1 ∨ paley20 a c = -1 := by
   rw [paley20_eq]
   decide +kernel
 
