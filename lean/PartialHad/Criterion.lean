@@ -74,7 +74,39 @@ theorem criterion_instance_hyps :
     instT * instTᵀ = (9 : ℤ) • (1 : Matrix (Fin 1) (Fin 1) ℤ) ∧ Odd (9 : ℤ) ∧
     instT * instTᵀ = (9 : ℤ) • (1 : Matrix (Fin 1) (Fin 1) ℤ) ∧ Odd (9 : ℤ) ∧
     ((4 : ℕ) : ℤ) ^ 2 < 4 * ((1 : ℕ) : ℤ) * 9 ∧ ((4 : ℕ) : ℤ) ^ 2 < 4 * ((1 : ℕ) : ℤ) * 9 := by
-  sorry
+  have hS : ∀ w : Fin 1 × Fin 2 → ℤ, instS *ᵥ w = (6 : ℤ) • w := by
+    intro w
+    simp [instS, Matrix.smul_mulVec]
+  have hT : ∀ (v : Fin 2 → ℤ) (a : Fin 1 → ℤ),
+      instS *ᵥ (fun p : Fin 1 × Fin 2 => a p.1 * v p.2) =
+        fun p => 2 * (instT *ᵥ a) p.1 * v p.2 := by
+    intro v a
+    funext p
+    have hp : p.1 = 0 := Subsingleton.elim _ _
+    rw [hS]
+    simp [instT, hp, Matrix.mulVec, dotProduct] <;> ring
+  have hc : ∀ v : Fin 2 → ℤ,
+      instS * Matrix.kronecker (1 : Matrix (Fin 1) (Fin 1) ℤ) (Matrix.vecMulVec v v) =
+        Matrix.kronecker (1 : Matrix (Fin 1) (Fin 1) ℤ) (Matrix.vecMulVec v v) * instS := by
+    intro v
+    simp [instS, Matrix.smul_mul, Matrix.mul_smul]
+  have hP : ∀ i j, instP i j = 1 ∨ instP i j = -1 := by
+    unfold instP; decide
+  have hPP : instP * instPᵀ = ((4 : ℕ) : ℤ) • (1 : Matrix (Fin 1) (Fin 1) ℤ) := by
+    refine Matrix.ext ?_
+    decide +kernel
+  have hTT : instT * instTᵀ = (9 : ℤ) • (1 : Matrix (Fin 1) (Fin 1) ℤ) := by
+    refine Matrix.ext ?_
+    decide +kernel
+  have hdet : instS.det ≠ 0 := by
+    unfold instS
+    rw [Matrix.det_smul, Matrix.det_one]
+    simp
+  refine ⟨by norm_num, ?_, ?_, ?_, hP, hP, hPP, hPP, dvd_refl _, dvd_refl _, hdet, hc _, hc _,
+    hT _, hT _, hTT, ⟨4, by norm_num⟩, hTT, ⟨4, by norm_num⟩, by norm_num, by norm_num⟩
+  · unfold IsSignVec; unfold instV0; decide
+  · unfold IsSignVec; unfold instV1; decide
+  · simp [instV0, instV1, dotProduct, Fin.sum_univ_two]
 
 /-- The smallest instance is maximal, by `criterion_isMaximal` applied to
 `criterion_instance_hyps`. -/
