@@ -82,7 +82,7 @@ theorem certU_signed_ne_zero (x : Fin 32 → ℤ) (hx : IsSignVec x) : certU ⬝
     intro j
     by_cases h : j < 32
     · simp only [x', dif_pos h]; exact hx _
-    · simp only [x', dif_neg h]; left; rfl
+    · simp [x', h]
   have key := goZero_sound 32 wU 0 goZero_certU x' hx'
   have hsum : certU ⬝ᵥ x = 0 + ∑ j ∈ Finset.range 32, wU j * x' j := by
     rw [zero_add, Finset.sum_range]

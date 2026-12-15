@@ -22,7 +22,10 @@ theorem tensor_isMaximal {m n k : Type*} [Fintype n] [Fintype k] [DecidableEq k]
     rw [← h']
     refine Finset.sum_congr rfl fun i _ => ?_
     rw [Finset.mul_sum]
-    exact Finset.sum_congr rfl fun j _ => by ring
+    refine Finset.sum_congr rfl fun j _ => ?_
+    have e : H.kronecker A (a, b) (i, j) = H a i * A b j := rfl
+    rw [e]
+    ring
   obtain ⟨i₀⟩ := ‹Nonempty k›
   refine hA (fun j => x (i₀, j)) (fun j => hx _) ?_
   funext b

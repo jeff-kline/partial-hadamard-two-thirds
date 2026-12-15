@@ -74,6 +74,7 @@ lemma gProd_mul (a : Fin s ↪ F) (S S' : Finset (Fin s)) (z : F) (hz : z ∉ Se
   have hne : z - a i ≠ 0 := sub_ne_zero.mpr (fun h => hz ⟨i, h.symm⟩)
   have hsq : quadraticChar F (z - a i) * quadraticChar F (z - a i) = 1 := by
     rw [← pow_two]; exact quadraticChar_sq_one hne
+  generalize quadraticChar F (z - a i) = c at hsq ⊢
   by_cases h1 : i ∈ S <;> by_cases h2 : i ∈ S' <;> simp [h1, h2, Finset.mem_symmDiff, hsq]
 
 /-- For at most two positions the bound is `s + 1` (odd characteristic). -/

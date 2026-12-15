@@ -60,13 +60,15 @@ theorem no_net_gain_le_two (hF : ringChar F ≠ 2)
 instance fact_prime_19 : Fact (Nat.Prime 19) := ⟨by norm_num⟩
 
 /-- Paley Hadamard matrix of order 20: row 0 all ones; row `p + 1` has `-1` in column 0, `1` in
-column `p + 1` and `χ (q - p)` in column `q + 1` for `q ≠ p`. -/
+column `p + 1` and `χ (q - p)` in column `q + 1` for `q ≠ p`.  The shifts by 1 in the row and
+column indices cancel, so the character argument is `(c : ZMod 19) - (a : ZMod 19)` and no
+truncated subtraction occurs. -/
 def paley20 : Matrix (Fin 20) (Fin 20) ℤ :=
   Matrix.of fun a c =>
     if a.val = 0 then 1
     else if c.val = 0 then -1
     else if a.val = c.val then 1
-    else quadraticChar (ZMod 19) (((c.val - 1 : ℕ) : ZMod 19) - ((a.val - 1 : ℕ) : ZMod 19))
+    else quadraticChar (ZMod 19) ((c.val : ZMod 19) - (a.val : ZMod 19))
 
 /-- The single run `q ↦ q + 1`. -/
 def run20 : ZMod 19 ↪ Fin 20 :=
@@ -97,8 +99,10 @@ def ε20 : Fin 2 → Fin 1 → ℤ := fun _ _ => 1
 def p20 : Fin 2 → Fin 1 → ZMod 19 := fun i _ => (i.val : ZMod 19)
 
 /-- Every hypothesis of `no_net_gain_le_two` holds for the Paley matrix of order 20 with the rows
-`1` and `2` deleted (`k = 2`, `M = 1`, `n = 20`, `b = 1`).  This instance is degenerate (the
-array is square), and only shows that the hypotheses can be met. -/
+`1` and `2` deleted (`k = 2`, `M = 1`, `n = 20`, `b = 1`).  The matrix is square and
+nonsingular, so the maximality and kernel hypotheses hold trivially and the conclusion already
+follows by counting.  The instance exercises neither the parity step nor the Paley-run lemma; it
+only shows that the hypotheses can be met. -/
 theorem paley20_instance :
     ringChar (ZMod 19) ≠ 2 ∧
     (∀ m m' : Fin 1, m ≠ m' → Disjoint (Set.range (R20 m)) (Set.range (R20 m'))) ∧

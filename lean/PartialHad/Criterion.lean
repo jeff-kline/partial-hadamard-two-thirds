@@ -40,8 +40,8 @@ theorem criterion_isMaximal {h t s₀ s₁ : ℕ}
 
 /-! ### The smallest instance: `h = 1`, `t = 2`
 
-The core `S = 6 • 1` is not a sign matrix; the instance only shows that the hypotheses of
-`criterion_isMaximal` can be met together. -/
+`h = 1` makes the parity step trivial, and the core `S = 6 • 1` is not a sign matrix; the
+instance only shows that the hypotheses of `criterion_isMaximal` can be met together. -/
 
 /-- Core `S = 6 • 1`. -/
 def instS : Matrix (Fin 1 × Fin 2) (Fin 1 × Fin 2) ℤ := (6 : ℤ) • 1
