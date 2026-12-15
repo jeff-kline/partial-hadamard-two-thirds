@@ -18,3 +18,5 @@ First pass (commit 258a250): PASS WITH CHANGES. Findings and dispositions:
 Recheck of the revised sentences: PASS WITH CHANGES. Three omissions (criterion hypotheses on $v_j$, $P_j$, $4\mid s_j$, $T_j$ integral; the size condition $(N-1)B<\lvert\F\rvert-k$; odd characteristic in the $k\le2$ case), all applied in the agent's suggested form. README and VERIFICATION sentences SUPPORTED.
 
 Verdict: PASS (after the changes above; final text pending author approval).
+
+Addendum (14 December 2026, later): the abstract (and its README mirror) gained the sentence "Lean 4 checks the abstract maximality criterion, the certificate for the $18\times32$ array and an abstract form of the deletion argument; the link to Young's arrays is proved on paper." It condenses the README paragraph checked above (SUPPORTED); the root agent checked it against `criterion_isMaximal`, `E_isMaximal` and `no_net_gain`. A cold check of this sentence is still due before the tag.

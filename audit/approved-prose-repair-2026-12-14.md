@@ -31,3 +31,5 @@ Topics: analytic-number-theory, character-sums, combinatorics, experimental-math
 ## Lean wording (approved 14 December 2026)
 
 The author approved the paper's "Formal verification" paragraph (Section 9) and the README Lean paragraph as committed in 904018e, and the push of the Lean merge to `main`. The optional abstract sentence on Lean was not adopted; the abstract is unchanged. The tag and release remain on hold.
+
+Correction (14 December 2026, later): the author then adopted an abstract sentence on Lean, the second offered form: "Lean 4 checks the abstract maximality criterion, the certificate for the $18\times32$ array and an abstract form of the deletion argument; the link to Young's arrays is proved on paper." It ends the abstract and the README abstract mirror.
