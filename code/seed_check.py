@@ -1,4 +1,4 @@
-"""Check the maximal 18 x 32 sign array E of Section 6.1.
+"""Check the maximal 18 x 32 sign array E of Section 7.1.
 
 Each row is a 32-bit mask; a set bit is a minus sign.  The program checks
 that the 18 rows are pairwise orthogonal (Hamming distance 16), and that no
