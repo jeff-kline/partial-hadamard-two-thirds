@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/FlwM90ZKSHE7ct6jTsLvL+rWT9I</id>
+  <title>arXiv Query: search_query=&amp;id_list=2612.12372&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-14T23:19:46Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2612.12372" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.12372v1</id>
+    <title>An Asymptotic Form of the Hadamard Conjecture</title>
+    <updated>2026-12-08T03:02:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.12372v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.12372v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For every positive integer $n$ divisible by four, we construct a partial Hadamard matrix with $n$ columns and $n-O(n^{3/4})$ rows. Equivalently, there exist $n-O(n^{3/4})$ pairwise orthogonal vectors in $\{-1,1\}^n$. This establishes an asymptotic form of the Hadamard conjecture.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-08T03:02:05Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Caden Young</name>
+    </author>
+  </entry>
+</feed>

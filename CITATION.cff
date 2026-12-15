@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the paper and identify the version used."
+title: "Partial Hadamard matrices with deficit near n^(2/3)"
+type: software
+version: "1.0.0"
+repository-code: "https://github.com/jeff-kline/partial-hadamard-two-thirds"
+authors:
+  - family-names: Kline
+    given-names: Jeffery
+license: GPL-3.0-only
+keywords:
+  - Hadamard matrices
+  - partial Hadamard matrices
+  - Hadamard conjecture
+  - maximal partial Hadamard matrices
+  - primes in short intervals

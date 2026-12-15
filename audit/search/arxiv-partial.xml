@@ -1,0 +1,1085 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/4v0lVNG6tJhneAmwGWz5GEtqKVk</id>
+  <title>arXiv Query: search_query=all:"partial Hadamard" OR all:"row-Hadamard" OR all:"Hadamard conjecture"&amp;id_list=&amp;start=0&amp;max_results=55</title>
+  <updated>2026-12-14T23:19:53Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22partial+Hadamard%22+OR+(all:%22row-Hadamard%22+OR+all:%22Hadamard+conjecture%22)&amp;start=0&amp;max_results=55&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>55</opensearch:itemsPerPage>
+  <opensearch:totalResults>72</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.12372v1</id>
+    <title>An Asymptotic Form of the Hadamard Conjecture</title>
+    <updated>2026-12-08T03:02:05Z</updated>
+    <link href="https://arxiv.org/abs/2612.12372v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.12372v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For every positive integer $n$ divisible by four, we construct a partial Hadamard matrix with $n$ columns and $n-O(n^{3/4})$ rows. Equivalently, there exist $n-O(n^{3/4})$ pairwise orthogonal vectors in $\{-1,1\}^n$. This establishes an asymptotic form of the Hadamard conjecture.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-08T03:02:05Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Caden Young</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.37817v1</id>
+    <title>The generalized Cartan-Hadamard conjecture</title>
+    <updated>2026-10-27T18:31:38Z</updated>
+    <link href="https://arxiv.org/abs/2610.37817v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.37817v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We establish the generalized Cartan-Hadamard conjecture, including rigidity in the equality case. As a corollary, we obtain that isoperimetric regions are bounded. We prove the conjecture for Alexandrov spaces with two sided curvature bounds as well. A sharp Michael-Simon-type inequality for hypersurfaces in these spaces is also shown.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-27T18:31:38Z</published>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Marcos Agnoletto</name>
+    </author>
+    <author>
+      <name>Márcio Fabiano Da Silva</name>
+    </author>
+    <author>
+      <name>Stefano Nardulli</name>
+    </author>
+    <author>
+      <name>Reinaldo Resende</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.20517v1</id>
+    <title>The isoperimetric inequality and CMC hypersurfaces in Cartan-Hadamard manifolds</title>
+    <updated>2026-09-17T14:57:00Z</updated>
+    <link href="https://arxiv.org/abs/2609.20517v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.20517v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that the sharp Euclidean isoperimetric inequality holds for domains in complete simply connected Riemannian $n$-manifolds of nonpositive sectional curvature, $3\leq n\leq9$, which establishes the Cartan-Hadamard conjecture in these dimensions. The main step is a sharp inequality for constant-mean-curvature hypersurfaces, proved via integrals over pairs of boundary points, together with estimates for Jacobi fields along geodesic chords of the boundary. The weights in these integrals depend on the length of the chord and its angles with the boundary, and are chosen dimension by dimension, with a Green function pole. The inequality persists for boundaries of isoperimetric regions trapped in geodesic balls, whose mean curvature is constant only on the free part and which may have singularities. The isoperimetric-profile argument of Kleiner and Ghomi-Spruck completes the proof.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-17T14:57:00Z</published>
+    <arxiv:comment>35 pages</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Shibing Chen</name>
+    </author>
+    <author>
+      <name>Mohammad Ghomi</name>
+    </author>
+    <author>
+      <name>Peng Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.17093v3</id>
+    <title>A proof of the Cartan-Hadamard conjecture for small volumes under a Ricci curvature lower bound</title>
+    <updated>2026-10-27T18:14:24Z</updated>
+    <link href="https://arxiv.org/abs/2609.17093v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.17093v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove the generalized Cartan-Hadamard conjecture, also known as the Aubin conjecture, in the small volume regime under a lower Ricci curvature bound, for any dimension $n\geq 2$. More precisely, we show that if $(M^n,g)$ is a Cartan-Hadamard manifold satisfying $\mathrm{Sec}_g\leq\bar k\leq 0$ and $\mathrm{Ric}_g\geq (n-1)\underline k$, then its isoperimetric profile is at least that of the model space of curvature $\bar k$ for small enough volumes. We also reduce the proof of the generalized Cartan-Hadamard conjecture to establishing rigidity in the equality case.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-15T12:27:24Z</published>
+    <arxiv:comment>We weakened Assumption 1 and added explanations for a few inequalities and steps</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Marcos Agnoletto</name>
+    </author>
+    <author>
+      <name>Márcio Fabiano Da Silva</name>
+    </author>
+    <author>
+      <name>Stefano Nardulli</name>
+    </author>
+    <author>
+      <name>Reinaldo Resende</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.14505v1</id>
+    <title>The Cartan-Hadamard isoperimetric inequality under controlled variation of curvature</title>
+    <updated>2026-09-13T13:30:45Z</updated>
+    <link href="https://arxiv.org/abs/2609.14505v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.14505v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove the Cartan-Hadamard conjecture (the sharp Euclidean isoperimetric inequality) in every dimension, assuming that the sectional curvature is pinched relative to a reference radius of curvature. The reference radius of curvature may vary, and the condition includes examples where the radius of curvature blows up, and the manifold has both unbounded (negative) and asymptotically vanishing sectional curvature. The key step in the proof is to control the entire convex hull of a quotient minimiser at its mean-curvature scale and compare the metric distortion with the surplus in the normalised hyperbolic isoperimetric profile at that same scale.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-13T13:30:45Z</published>
+    <arxiv:comment>11 pages, no figures</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Glen Wheeler</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.11005v1</id>
+    <title>The Cartan-Hadamard conjecture in dimension five</title>
+    <updated>2026-09-10T02:28:53Z</updated>
+    <link href="https://arxiv.org/abs/2609.11005v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.11005v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that the sharp Euclidean isoperimetric inequality holds for domains in complete simply connected Riemannian $5$-manifolds of nonpositive sectional curvature, which establishes the Cartan-Hadamard conjecture in that dimension. The main step is a sharp inequality for constant-mean-curvature hypersurfaces, proved via integrals over pairs of boundary points, in the spirit of Banchoff-Pohl, together with an estimate for Jacobi fields along geodesic chords. The inequality persists for boundaries of isoperimetric regions in geodesic balls, whose mean curvature is constant only on the free part. An isoperimetric-profile argument, after Kleiner, completes the proof. Our method also gives a new proof in dimension $3$.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-10T02:28:53Z</published>
+    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Shibing Chen</name>
+    </author>
+    <author>
+      <name>Mohammad Ghomi</name>
+    </author>
+    <author>
+      <name>Peng Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.25058v2</id>
+    <title>On the exact discretization of the $L_2$-norm in spaces generated by Rademacher functions and their $p$-adic analogues</title>
+    <updated>2026-11-23T22:47:25Z</updated>
+    <link href="https://arxiv.org/abs/2608.25058v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.25058v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Sufficient conditions for the exact discretization of the $L_2$-norm in the space spanned by generalized Rademacher functions are proved. It is shown that the sufficient number of nodes for discretization with the minimal number of nodes is equal to $N$ or $N+1$ and depends on the dimension $N$. The conjecture of F.~Dai, A.~Prymak, V.~N.~Temlyakov, and S.~Yu.~Tikhonov on the positivity of weights in the exact discretization of the $L_2$-norm with a minimal number of points considered. It was investigated in which cases it holds and in which it fails for the spaces spanned by the $N$ generalized Rademacher functions with base $p$, and how the validity of the conjecture in this case depends on the parameters $p$ and $N$. The connection with generalized Hadamard matrices, the Hadamard's conjecture and Seberry's conjecture is demonstrated.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-25T18:52:39Z</published>
+    <arxiv:comment>16 pages</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Anna Kazakova</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2608.12020v1</id>
+    <title>Total curvature and isoperimetric inequalities in pinched Cartan-Hadamard manifolds</title>
+    <updated>2026-08-12T12:57:54Z</updated>
+    <link href="https://arxiv.org/abs/2608.12020v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.12020v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We establish a sharp lower bound for the total Gauss-Kronecker curvature of convex hypersurfaces in Cartan-Hadamard manifolds with pinched negative curvature. The bound holds in all dimensions when the diameter is small relative to the curvature scale, and in dimensions 4 and 5 without any restriction on the diameter, provided that the pinching is sufficiently tight. The proofs are based on the Chern-Gauss-Bonnet theorem and weighted Hsiung-Minkowski inequalities. As an application, we obtain the isoperimetric inequality of the Cartan-Hadamard conjecture in dimension 5 under sufficiently pinched curvature.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-12T12:57:54Z</published>
+    <arxiv:comment>19 pages</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Mohammad Ghomi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.20765v2</id>
+    <title>Multiplier obstructions for Legendre pairs of length 333</title>
+    <updated>2026-10-28T22:54:29Z</updated>
+    <link href="https://arxiv.org/abs/2607.20765v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.20765v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A Legendre pair of length 333 would yield a Hadamard matrix of order 668, the smallest order presently unresolved by the Hadamard conjecture. We study the structured case in which both sequences are fixed by a common subgroup $H\leq(\mathbb Z/333\mathbb Z)^\times$ acting by coordinate multiplication. We prove that such a pair can exist only when $|H|\leq 6$. After a mod-3 compression reduces the problem to an order-108 kernel, there are exactly 30 subgroups. We exclude 21 of them, including all 19 subgroups of order at least 9. The final order-9 subgroup is eliminated analytically: its orbit structure restricts the 9-compressed entries to $\{\pm1,\pm17,\pm19,\pm35,\pm37\}$; the Legendre equations force a $+17,-17$ pair in one compressed sequence, and a single-shift autocorrelation bound then contradicts the required compressed correlation. The remaining exclusions use full-image compression, a row-sum congruence, exact meet-in-the-middle enumeration, and proof-carrying pseudo-Boolean encodings. The solver-assisted cases are accompanied by independently checked DRAT proofs or direct arithmetic certificates. The result constrains fixed common-multiplier symmetry only; the unrestricted existence problems remain open.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-22T22:31:56Z</published>
+    <arxiv:comment>12 pages, 3 tables; accepted for publication in Journal of Combinatorial Designs. Acceptance information added; manuscript unchanged</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Arthur F. Ramos</name>
+    </author>
+    <author>
+      <name>David B. Hulak</name>
+    </author>
+    <author>
+      <name>Ruy J. G. B. de Queiroz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.06951v1</id>
+    <title>A sharp isoperimetric inequality and the top order $Q$-curvature</title>
+    <updated>2026-07-08T03:26:19Z</updated>
+    <link href="https://arxiv.org/abs/2607.06951v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.06951v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For a smooth, complete and normal metric $g = e^{2u}|dx|^2$ with finite total $n$-th order $Q$-curvature on $\mathbb{R}^n$ with dimension $n \geq 2$, we first show that everywhere non-negativity (resp. non-positivity) $n$-th order $Q$-curvature $Q_g^{(n)}$ implies everywhere non-negativity (resp. non-positivity) of the sectional curvature. Based on this fact, we secondly show that, once $Q_g^{(n)}$ is non-negative, then for any compact domain $Ω\subset \mathbb{R}^n$ with smooth boundary $\partialΩ$, the following sharp isoperimetric inequality holds: $$|\partialΩ|_g^{\frac{n}{n-1}} \geq n^{\frac{n}{n-1}} |\mathbb{B}^n|^{\frac{1}{n-1}} \left(1 - \frac{2}{(n-1)!\,|\mathbb{S}^n|} \int_{\mathbb{R}^n} Q_g^{(n)} \, dμ_g\right) |Ω|_g.$$ The third claim in this article is that, if the $n$-th order $Q$-curvature, $Q_g^{(n)}$, is non-positive and under the main assumption that Cartan-Hadamard conjecture holds true, then we have the sharp inequality $$|\partialΩ|_g^{\frac{n}{n-1}} \geq n^{\frac{n}{n-1}} |\mathbb{B}^n|^{\frac{1}{n-1}}|Ω|_g.$$</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-08T03:26:19Z</published>
+    <arxiv:comment>33 pages</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Mingxiang Li</name>
+    </author>
+    <author>
+      <name>Xingwang Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.10872v1</id>
+    <title>Quantum Colorings of Spheres</title>
+    <updated>2026-06-09T13:49:08Z</updated>
+    <link href="https://arxiv.org/abs/2606.10872v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.10872v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cameron, Montanaro, Newman, Severini and Winter gave a construction which shows that, for $n \in \{2,4,8\}$, any graph $G$ which admits a real $n$-dimensional orthogonal representation is quantumly $n$-colorable. This result can be recast as the statement that the real sphere $S^{n-1}$ is quantumly $n$-colorable for these values of $n$. We investigate possible extensions of their construction. We first show that their hypothesis that the orthogonal representation be real-valued is required by proving that there is no analogue of this for the complex spheres, which all have quantum chromatic number strictly bigger than the dimension except in two dimensions. We also provide candidate finitary witnesses of this and show for the first time that the real and complex orthogonal ranks are distinct as a byproduct. For the real case, we show that if $S^{n-1}$ is quantumly $n$-colorable, then either $n=2$ or $n$ is a multiple of 4, and show that the converse holds whenever a Hadamard matrix of order $n$ exists. Hence, assuming the Hadamard conjecture, this completely classifies the dimensions to which the CMNSW construction can be extended. Our method of proof involves showing the equivalence between the existence of such a construction and the existence of a maximal code space for Clifford-algebraic errors given a clean ancilla, and we believe that the representation-theoretic techniques we use for tackling the latter problem could be of independent interest. It also follows from this equivalence that $S^{n-1}$ admits a rank-one quantum $n$-coloring if and only if $n \in \{2,4,8\}$, thereby settling a conjecture of Zeng and Zhang, as does the fact that for all $m \geq 1$, there exists a catalytic zero-error remote state preparation protocol for real $m$-qubit states with $m$ bits of communication and which consumes $m$ ebits.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-09T13:49:08Z</published>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Olivier Lalonde</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.24638v2</id>
+    <title>Isoperimetric and total curvature inequalities in Cartan-Hadamard manifolds with nullity</title>
+    <updated>2026-10-25T16:49:17Z</updated>
+    <link href="https://arxiv.org/abs/2605.24638v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.24638v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Using the Chern-Gauss-Bonnet theorem, we establish a sharp inequality for the total Gauss-Kronecker curvature of convex hypersurfaces in Cartan-Hadamard manifolds $M^n$ with nullity index at least $n-3$. Consequently, the Euclidean isoperimetric inequality extends to $M^n$, which proves the Cartan-Hadamard conjecture for these spaces.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-23T15:59:21Z</published>
+    <arxiv:comment>8 pages; Minor revisions; Accepted for publication in Proceedings of AMS</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Mohammad Ghomi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.18705v1</id>
+    <title>Nested nodal loops for sums of Laplace eigenfunctions</title>
+    <updated>2026-05-18T17:38:22Z</updated>
+    <link href="https://arxiv.org/abs/2605.18705v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.18705v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study nested loops in zero sets of sums of Laplace eigenfunctions on closed surfaces. In the real-analytic category, answering a question of Logunov, we prove a uniform bound for the number of rooted double nests in terms of the surface, the root, and the spectral cutoff. We show that this analyticity hypothesis is sharp: on a smooth sphere, a linear combination of eigenfunctions with eigenvalues \(0\) and \(2\) can have infinitely many rooted double nests. We also answer a question of Logunov and Nadirashvili by constructing a planar biharmonic function whose nodal set contains a double nest, and we prove a quantitative bound for entire biharmonic functions of polynomial growth. The biharmonic construction gives a nodal-set manifestation of the failure of the Boggio--Hadamard conjecture from the 1900s.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-18T17:38:22Z</published>
+    <arxiv:comment>9 pages, 2 figures, comments welcome</arxiv:comment>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Robert Koirala</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.18699v1</id>
+    <title>Nested nodal loops of biharmonic functions</title>
+    <updated>2026-05-18T17:36:21Z</updated>
+    <link href="https://arxiv.org/abs/2605.18699v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.18699v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Given any \(n\in\mathbb{N}\), we construct a real-valued biharmonic polynomial on \(\mathbb{R}^2\) whose zero set contains a nest of \(n\) smooth, disjoint topological loops, meaning that the \(k\)-th loop lies inside the domain bounded by the \((k+1)\)-st loop for \(k=1,\ldots,n-1\). The case \(n=2\), i.e., the existence of two nested loops, is related to the failure of the Boggio-Hadamard conjecture from the early 1900s.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-18T17:36:21Z</published>
+    <arxiv:comment>4 pages, 1 figure, comments welcome</arxiv:comment>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Javier Gómez-Serrano</name>
+    </author>
+    <author>
+      <name>Robert Koirala</name>
+    </author>
+    <author>
+      <name>Alexander Logunov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2603.30013v1</id>
+    <title>Counting partial Hadamard matrices in the cubic regime</title>
+    <updated>2026-03-31T17:09:34Z</updated>
+    <link href="https://arxiv.org/abs/2603.30013v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2603.30013v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a precise asymptotic formula for the number of $n\times 4t$ partial Hadamard matrices in the regimes $t/n^3\to\infty$ and $t/n^3\toΘ$ for sufficiently large fixed $Θ$. This strengthens earlier results of de~Launey and Levin, who obtained the asymptotic for $t/n^{12}\to\infty$, and of Canfield, who extended this to $t/n^4\to\infty$.</summary>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-03-31T17:09:34Z</published>
+    <arxiv:primary_category term="math.PR"/>
+    <author>
+      <name>Damek Davis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.19198v2</id>
+    <title>Higher-order Sobolev and Rellich inequalities via iterated Talenti's principle</title>
+    <updated>2026-01-12T07:20:18Z</updated>
+    <link href="https://arxiv.org/abs/2509.19198v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.19198v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper we establish higher-order Sobolev and Rellich-type inequalities on non-compact Riemannian manifolds supporting an isoperimetric inequality. We highlight two notable settings: manifolds with non-negative Ricci curvature and having Euclidean volume growth (supporting Brendle's isoperimetric inequality) and manifolds with non-positive sectional curvature (satisfying the Cartan-Hadamard conjecture or supporting Croke's isoperimetric inequality). Our proofs rely on various symmetrization techniques, the key ingredient is an iterated Talenti's comparison principle. The non-iterated version is analogous to the main result of Chen and Li [J. Geom. Anal., 2023].</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-23T16:15:08Z</published>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Csaba Farkas</name>
+    </author>
+    <author>
+      <name>Sándor Kajántó</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.14463v1</id>
+    <title>Equiangular tight frames in real symplectic space: Zauner's conjecture and the skew Hadamard conjecture</title>
+    <updated>2025-09-17T22:30:32Z</updated>
+    <link href="https://arxiv.org/abs/2509.14463v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.14463v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce the notion of equiangular tight frames in real symplectic spaces and formulate a conjecture on their existence in terms of the dimension and number of vectors. Our main results shows the "symplectic Zauner's conjecture" is equivalent to the skew Hadamard conjecture. The proof involves counting subgraphs called "diamonds" in tournaments.</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-17T22:30:32Z</published>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Kean Fallon</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.10580v1</id>
+    <title>The Structure of Extremal Bad Science Matrices</title>
+    <updated>2025-09-11T20:47:43Z</updated>
+    <link href="https://arxiv.org/abs/2509.10580v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.10580v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the 'bad science matrix problem': among all matrices $A\in\mathbb{R}^{n\times n}$ whose rows have unit $\ell_2$-norm, determine the maximum of $β(A)=\frac{1}{2^n}\sum_{x\in\{\pm1\}^n}\|Ax\|_\infty$. Steinerberger [1] (arXiv:2402.03205) showed that the optimal asymptotic rate is $(1+o(1))\sqrt{2\log n}$, and that this rate is attained with high probability by matrices with i.i.d. $\pm1$ entries after normalization. More recent explicit constructions [2] (arXiv:2408.00933) achieve $β(A)\ge\sqrt{\log_2(n)+1}$, which lies within a constant factor of the asymptotic optimum. In this paper we bridge the gap between the probabilistic and explicit approaches. We give a geometric description of extremizers as (nearly) isoperimetrically extremal partitions of the $n$-dimensional hypercube induced by the rows of $A$. We obtain precise rates for heuristic constructions by recasting the maximization of $β(A)$ in the language of high-dimensional central-limit theorems as in Fang, Koike, Liu and Zhao [16] (arXiv:2305.17365). Using these connections, we present a family of explicit deterministic matrices $A_n$ that exist for all $n$ under the assumption of Hadamard's conjecture, and for infinitely many $n$ unconditionally, such that for all $n$ sufficiently large $β(A_n)\ge\bigl(1 - \frac{\log\log(2n)}{4\log(2n)}\bigr)\sqrt{2\log(2n)}.$</summary>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-11T20:47:43Z</published>
+    <arxiv:comment>27 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="math.FA"/>
+    <author>
+      <name>Shridhar Sinha</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.11971v2</id>
+    <title>A local isoperimetric inequality for balls with nonpositive curvature</title>
+    <updated>2026-02-19T15:45:55Z</updated>
+    <link href="https://arxiv.org/abs/2505.11971v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.11971v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that small perturbations of the metric of a ball in Euclidean n-space to metrics with nonpositive curvature do not reduce the isoperimetric ratio. Furthermore, the isoperimetric ratio is preserved only if the perturbation corresponds to a homothety of the ball. These results establish a sharp local version of the Cartan-Hadamard conjecture.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-17T12:13:05Z</published>
+    <arxiv:comment>8 pages; Minor revisions. Accepted for publication in Int. Math. Res. Not. (IMRN)</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Mohammad Ghomi</name>
+    </author>
+    <author>
+      <name>John Ioannis Stavroulakis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.09697v1</id>
+    <title>Determinants of Seidel Tournament Matrices</title>
+    <updated>2024-06-14T03:46:47Z</updated>
+    <link href="https://arxiv.org/abs/2406.09697v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.09697v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Seidel matrix of a tournament on $n$ players is an $n\times n$ skew-symmetric matrix with entries in $\{0, 1, -1\}$ that encapsulates the outcomes of the games in the given tournament. It is known that the determinant of an $n\times n$ Seidel matrix is $0$ if $n$ is odd, and is an odd perfect square if $n$ is even. This leads to the study of the set \[ \mathcal{D}(n)= \{ \sqrt{\det S}: \mbox{ $S$ is an $n\times n$ Seidel matrix}\}. \] This paper studies various questions about $\mathcal{D}(n)$. It is shown that $\mathcal{D}(n)$ is a proper subset of $\mathcal{D}(n+2)$ for every positive even integer, and every odd integer in the interval $[1, 1+n^2/2]$ is in $\mathcal{D}(n)$ for $n$ even. The expected value and variance of $\det S$ over the $n\times n$ Seidel matrices chosen uniformly at random is determined, and upper bounds on $\max \mathcal{D}(n)$ are given, and related to the Hadamard conjecture. Finally, it is shown that for infinitely many $n$, $\mathcal{D}(n)$ contains a gap (that is, there are odd integers $k&lt;\ell &lt;m$ such that $k, m \in \mathcal{D}(n)$ but $\ell \notin \mathcal{D}(n)$) and several properties of the characteristic polynomials of Seidel matrices are established.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-14T03:46:47Z</published>
+    <arxiv:comment>21 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Sarah Klanderman</name>
+    </author>
+    <author>
+      <name>MurphyKate Montee</name>
+    </author>
+    <author>
+      <name>Andrzej Piotrowski</name>
+    </author>
+    <author>
+      <name>Alex Rice</name>
+    </author>
+    <author>
+      <name>Bryan Shader</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.13202v1</id>
+    <title>A Note on Approximate Hadamard Matrices</title>
+    <updated>2024-02-20T18:10:58Z</updated>
+    <link href="https://arxiv.org/abs/2402.13202v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.13202v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A Hadamard matrix is a scaled orthogonal matrix with $\pm 1$ entries. Such matrices exist in certain dimensions: the Hadamard conjecture is that such a matrix always exists when $n$ is a multiple of 4. A conjecture attributed to Ryser is that no circulant Hadamard matrices exist when $n &gt; 4$. Recently, Dong and Rudelson proved the existence of approximate Hadamard matrices in all dimensions: there exist universal $0&lt; c &lt; C &lt; \infty$ so that for all $n \geq 1$, there is a matrix $A \in \left\{-1,1\right\}^{n \times n}$ satisfying, for all $x \in \mathbb{R}^n$, $$ c \sqrt{n} \|x\|_2 \leq \|Ax\|_2 \leq C \sqrt{n} \|x\|_2.$$ We observe that, as a consequence of the existence of flat Littlewood polynomials, circulant approximate Hadamard matrices exist for all $n \geq 1$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-20T18:10:58Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Stefan Steinerberger</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.12035v1</id>
+    <title>Embeddable partial Hadamard matrices related to the projective planes</title>
+    <updated>2023-12-19T10:43:27Z</updated>
+    <link href="https://arxiv.org/abs/2312.12035v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.12035v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The existence of a projective plane of order $p\equiv3\pmod{4}$, where $p$ is a prime power, is shown to be equivalent to the existence of a balancedly multi-splittable embeddable $p^2\times p(p+1)$ partial Hadamard matrix.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-19T10:43:27Z</published>
+    <arxiv:comment>14 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Hadi Kharaghani</name>
+    </author>
+    <author>
+      <name>Sho Suda</name>
+    </author>
+    <author>
+      <name>Yash Shamsundar Khobragade</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.06200v3</id>
+    <title>Achieving the Fundamental Limit of Lossless Analog Compression via Polarization</title>
+    <updated>2024-01-19T05:55:02Z</updated>
+    <link href="https://arxiv.org/abs/2312.06200v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.06200v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper, we study the lossless analog compression for i.i.d. nonsingular signals via the polarization-based framework. We prove that for nonsingular source, the error probability of maximum a posteriori (MAP) estimation polarizes under the Hadamard transform, which extends the polarization phenomenon to analog domain. Building on this insight, we propose partial Hadamard compression and develop the corresponding analog successive cancellation (SC) decoder. The proposed scheme consists of deterministic measurement matrices and non-iterative reconstruction algorithm, providing benefits in both space and computational complexity. Using the polarization of error probability, we prove that our approach achieves the information-theoretical limit for lossless analog compression developed by Wu and Verdu.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-11T08:28:20Z</published>
+    <arxiv:comment>48 pages, 5 figures. This work was presented in part at the 2023 IEEE Global Communications Conference</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Shuai Yuan</name>
+    </author>
+    <author>
+      <name>Liuquan Yao</name>
+    </author>
+    <author>
+      <name>Yuan Li</name>
+    </author>
+    <author>
+      <name>Huazi Zhang</name>
+    </author>
+    <author>
+      <name>Jun Wang</name>
+    </author>
+    <author>
+      <name>Wen Tong</name>
+    </author>
+    <author>
+      <name>Zhiming Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.07522v2</id>
+    <title>A survey of complex generalized weighing matrices and a construction of quantum error-correcting codes</title>
+    <updated>2023-11-07T15:34:26Z</updated>
+    <link href="https://arxiv.org/abs/2309.07522v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.07522v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Some combinatorial designs, such as Hadamard matrices, have been extensively researched and are familiar to readers across the spectrum of Science and Engineering. They arise in diverse fields such as cryptography, communication theory, and quantum computing. Objects like this also lend themselves to compelling mathematics problems, such as the Hadamard conjecture. However, complex generalized weighing matrices, which generalize Hadamard matrices, have not received anything like the same level of scrutiny. Motivated by an application to the construction of quantum error-correcting codes, which we outline in the latter sections of this paper, we survey the existing literature on complex generalized weighing matrices. We discuss and extend upon the known existence conditions and constructions, and compile known existence results for small parameters. Some interesting quantum codes are constructed to demonstrate their value.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-14T08:47:38Z</published>
+    <arxiv:comment>33 pages including appendix</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ronan Egan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.16812v1</id>
+    <title>Implementing Hadamard Matrices in SageMath</title>
+    <updated>2023-06-29T09:48:31Z</updated>
+    <link href="https://arxiv.org/abs/2306.16812v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.16812v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Hadamard matrices are $(-1, +1)$ square matrices with mutually orthogonal rows. The Hadamard conjecture states that Hadamard matrices of order $n$ exist whenever $n$ is $1$, $2$, or a multiple of $4$. However, no construction is known that works for all values of $n$, and for some orders no Hadamard matrix has yet been found. Given the many practical applications of these matrices, it would be useful to have a way to easily check if a construction for a Hadamard matrix of order $n$ exists, and in case to create it. This project aimed to address this, by implementing constructions of Hadamard and skew Hadamard matrices to cover all known orders less than or equal to $1000$ in SageMath, an open-source mathematical software. Furthermore, we implemented some additional mathematical objects, such as complementary difference sets and T-sequences, which were not present in SageMath but are needed to construct Hadamard matrices.
+  This also allows to verify the correctness of the results given in the literature; within the $n\leq 1000$ range, just one order, $292$, of a skew Hadamard matrix claimed to have a known construction, required a fix.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-29T09:48:31Z</published>
+    <arxiv:comment>pdflatex+biber, 32 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Matteo Cati</name>
+    </author>
+    <author>
+      <name>Dmitrii V. Pasechnik</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2303.12713v1</id>
+    <title>Real matrices whose columns have equal modulus coordinates</title>
+    <updated>2023-03-22T16:53:54Z</updated>
+    <link href="https://arxiv.org/abs/2303.12713v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2303.12713v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study $m \times n$ matrices whose columns are of the form \[\{(a_{1j},\ldots, a_{nj}): \quad a_{1j} = λ_j,\ a_{ij} = \pmλ_j\ , \ λ_j &gt;0 ,\ j=1,2,\ldots,n\}.\]
+  We explicitly construct for all $a = (a_1,\ldots, a_{\frac{m(m- 1)}{2}}) \in \mathbb{R}^{\frac{m(m-1)}{2}}$ a matrix of the above form whose rows have pairwise dot product equal to $a$. Using Hardamard matrices constructed by Sylvester we classify all matrices of the above form whose rows have pairwise dot product equal to $a$. We also use our results to reformulate the Hadamard conjecture.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-03-22T16:53:54Z</published>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Sara Botelho-Andrade</name>
+    </author>
+    <author>
+      <name>Peter G. Casazza</name>
+    </author>
+    <author>
+      <name>Desai Cheng</name>
+    </author>
+    <author>
+      <name>Tin Tran</name>
+    </author>
+    <author>
+      <name>Janet Tremain</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.08346v2</id>
+    <title>A proof of Ryser's circulant Hadamard conjecture</title>
+    <updated>2026-10-30T13:41:13Z</updated>
+    <link href="https://arxiv.org/abs/2302.08346v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.08346v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that an $n\times n$ circulant Hadamard matrix must satisfy a family of congruence equations that have solutions only when $n \leq 4$, proving Ryser's 1963 conjecture that no such matrices exist for $n&gt;4$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-16T15:03:29Z</published>
+    <arxiv:comment>Error found by AI. Corrected proof may be found here: https://github.com/openai/math/tree/main/preprints/The-circulant-Hadamard-conjecture-September-23-2026</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Joshua Morris</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.13157v1</id>
+    <title>Equivariant neural networks for recovery of Hadamard matrices</title>
+    <updated>2022-01-31T12:07:07Z</updated>
+    <link href="https://arxiv.org/abs/2201.13157v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.13157v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a message passing neural network architecture designed to be equivariant to column and row permutations of a matrix. We illustrate its advantages over traditional architectures like multi-layer perceptrons (MLPs), convolutional neural networks (CNNs) and even Transformers, on the combinatorial optimization task of recovering a set of deleted entries of a Hadamard matrix. We argue that this is a powerful application of the principles of Geometric Deep Learning to fundamental mathematics, and a potential stepping stone toward more insights on the Hadamard conjecture using Machine Learning techniques.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-31T12:07:07Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Augusto Peres</name>
+    </author>
+    <author>
+      <name>Eduardo Dias</name>
+    </author>
+    <author>
+      <name>Luís Sarmento</name>
+    </author>
+    <author>
+      <name>Hugo Penedones</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2110.15551v1</id>
+    <title>Partial Hadamard Encoded Synthetic Transmit Aperture for High Frame Rate Imaging with Minimal l2-Norm Least Square Method</title>
+    <updated>2021-10-29T05:31:47Z</updated>
+    <link href="https://arxiv.org/abs/2110.15551v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2110.15551v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Synthetic transmit aperture (STA) ultrasound imaging is well known for ideal focusing in the full field of view. However, it suffers from low signal-to-noise ratio (SNR) and low frame rate, because each array element must be activated individually. In our previous study, we encoded all the array elements with partial Hadamard matrix and reconstructed the complete STA dataset with compressed sensing (CS) algorithm (CS-STA). As all the elements are activated in each transmission and the number of transmissions is smaller than that of STA, this method can achieve higher SNR and higher frame rate. Its main drawback is the time-consuming CS reconstruction. In this study, we accelerate the complete STA dataset reconstruction with minimal l2-norm least square method. Thanks of the orthogonality of partial Hadamard matrix, the minimal l2-norm least square solution can be easily calculated. The proposed method is tested with simulation data and experimental phantom and in-vivo data. The results demonstrate that the proposed method achieves ~5*10^3 times faster reconstruction speed than CS algorithm. The simulation results demonstrate that the proposed method is capable of achieving the same accuracy for STA dataset reconstruction as conventional CS-STA method. The simulations, phantom and in-vivo experiments show that the proposed method is capable of improving the generalized contrast-to-noise ratio (gCNR) and SNR with maintained spatial resolution and fewer transmissions, compared with STA. In conclusion, the improved image quality and reduced computational time of LS-STA pave the way for its real-time applications in the clinics.</summary>
+    <category term="physics.med-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-10-29T05:31:47Z</published>
+    <arxiv:primary_category term="physics.med-ph"/>
+    <author>
+      <name>Jingke Zhang</name>
+    </author>
+    <author>
+      <name>Jing Liu</name>
+    </author>
+    <author>
+      <name>Wei Fan</name>
+    </author>
+    <author>
+      <name>Weibao Qiu</name>
+    </author>
+    <author>
+      <name>Jianwen Luo</name>
+    </author>
+    <arxiv:doi>10.1088/1361-6560/ac6202</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1361-6560/ac6202" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2103.08240v2</id>
+    <title>Some rigidity results for Sobolev inequalities and related PDEs on Cartan-Hadamard manifolds</title>
+    <updated>2022-02-18T10:50:32Z</updated>
+    <link href="https://arxiv.org/abs/2103.08240v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2103.08240v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The Cartan-Hadamard conjecture states that, on every $n$-dimensional Cartan-Hadamard manifold $ \mathbb{M}^n $, the isoperimetric inequality holds with Euclidean optimal constant, and any set attaining equality is necessarily isometric to a Euclidean ball. This conjecture was settled, with positive answer, for $n \le 4$. It was also shown that its validity in dimension $n$ ensures that every $p$-Sobolev inequality ($ 1 &lt; p &lt; n $) holds on $ \mathbb{M}^n $ with Euclidean optimal constant. In this paper we address the problem of classifying all Cartan-Hadamard manifolds supporting an optimal function for the Sobolev inequality. We prove that, under the validity of the $n$-dimensional Cartan-Hadamard conjecture, the only such manifold is $ \mathbb{R}^n $, and therefore any optimizer is an Aubin-Talenti profile (up to isometries). In particular, this is the case in dimension $n \le 4$.
+  Optimal functions for the Sobolev inequality are weak solutions to the critical $p$-Laplace equation. Thus, in the second part of the paper, we address the classification of radial solutions (not necessarily optimizers) to such a PDE. Actually, we consider the more general critical or supercritical equation \[ -Δ_p u = u^q \, , \quad u&gt;0 \, , \qquad \text{on } \mathbb{M}^n \, , \] where $q \ge p^*-1$. We show that if there exists a radial finite-energy solution, then $\mathbb{M}^n$ is necessarily isometric to $\mathbb{R}^n$, $q=p^*-1$ and $u$ is an Aubin-Talenti profile. Furthermore, on model manifolds, we describe the asymptotic behavior of radial solutions not lying in the energy space $\dot{W}^{1,p}(\mathbb{M}^n)$, studying separately the $p$-stochastically complete and incomplete cases.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.FA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-03-15T09:50:44Z</published>
+    <arxiv:comment>Accepted for publication on Annali della Scuola Normale Superiore di Pisa, Classe di Scienze</arxiv:comment>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Matteo Muratori</name>
+    </author>
+    <author>
+      <name>Nicola Soave</name>
+    </author>
+    <arxiv:doi>10.2422/2036-2145.202105_071</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.2422/2036-2145.202105_071" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.00531v1</id>
+    <title>Nonexistence of radial optimal functions for the Sobolev inequality on Cartan-Hadamard manifolds</title>
+    <updated>2020-03-01T17:39:17Z</updated>
+    <link href="https://arxiv.org/abs/2003.00531v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.00531v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It is well known that the Euclidean Sobolev inequality holds on any Cartan-Hadamard manifold of dimension $ n\ge 3 $, i.e. any complete, simply connected Riemannian manifold with nonpositive sectional curvature. As a byproduct of the Cartan-Hadamard conjecture, a longstanding problem in the mathematical literature settled only very recently in a breakthrough paper by Ghomi and Spruck, we can now assert that the optimal constant is also Euclidean, namely it coincides with the one achieved in the Euclidean space $ \mathbb{R}^n $ by the Aubin-Talenti functions. One may ask whether there exist at all optimal functions on a generic Cartan-Hadamard manifold $ \mathbb{M}^n $. What we prove here, with ad hoc arguments that do not take advantage of the validity of the Cartan-Hadamard conjecture, is that this is false at least for functions that are radially symmetric with respect to the geodesic distance from a fixed pole. More precisely, we show that if the optimum in the Sobolev inequality is achieved by some radial function, then $\mathbb{M}^n $ must be isometric to $ \mathbb{R}^n $.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-01T17:39:17Z</published>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Tatsuki Kawakami</name>
+    </author>
+    <author>
+      <name>Matteo Muratori</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1909.02350v2</id>
+    <title>Fundamental tones of clamped plates in nonpositively curved spaces</title>
+    <updated>2020-03-14T14:16:01Z</updated>
+    <link href="https://arxiv.org/abs/1909.02350v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1909.02350v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study Lord Rayleigh's problem for clamped plates on an arbitrary $n$-dimensional $(n\geq 2)$ Cartan-Hadamard manifold $(M,g)$ with sectional curvature $\textbf{K}\leq -κ^2$ for some $κ\geq 0.$ We first prove a McKean-type spectral gap estimate, i.e. the fundamental tone of any domain in $(M,g)$ is universally bounded from below by $\frac{(n-1)^4}{16}κ^4$ whenever the $κ$-Cartan-Hadamard conjecture holds on $(M,g)$, e.g. in 2- and 3-dimensions due to Bol (1941) and Kleiner (1992), respectively. In 2- and 3-dimensions we prove sharp isoperimetric inequalities for sufficiently small clamped plates, i.e. the fundamental tone of any domain in $(M,g)$ of volume $v&gt;0$ is not less than the corresponding fundamental tone of a geodesic ball of the same volume $v$ in the space of constant curvature $-κ^2$ provided that $v\leq c_n/κ^n$ with $c_2\approx 21.031$ and $c_3\approx 1.721$, respectively. In particular, Rayleigh's problem in Euclidean spaces resolved by Nadirashvili (1992) and Ashbaugh and Benguria (1995) appears as a limiting case in our setting (i.e. $\textbf{K}\equivκ=0$). The sharpness of our results requires the validity of the $κ$-Cartan-Hadamard conjecture (i.e. sharp isoperimetric inequality on $(M,g)$) and peculiar properties of the Gaussian hypergeometric function, both valid only in dimensions 2 and 3; nevertheless, some nonoptimal estimates of the fundamental tone of arbitrary clamped plates are also provided in high-dimensions. As an application, by using the sharp isoperimetric inequality for small clamped hyperbolic discs, we give necessarily and sufficient conditions for the existence of a nontrivial solution to an elliptic PDE involving the biharmonic Laplace-Beltrami operator.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-09-05T12:09:32Z</published>
+    <arxiv:comment>28 pages, 3 figures, 2 tables. To appear in Advances in Mathematics</arxiv:comment>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Alexandru Kristály</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1907.12683v3</id>
+    <title>Proof of the circulant Hadamard conjecture</title>
+    <updated>2019-09-04T22:10:16Z</updated>
+    <link href="https://arxiv.org/abs/1907.12683v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1907.12683v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper the circulant Hadamard conjecture is proved.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-07-29T23:10:30Z</published>
+    <arxiv:comment>23 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ronald Orozco López</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.10314v1</id>
+    <title>Constructions of unextendible entangled bases</title>
+    <updated>2019-06-25T04:01:05Z</updated>
+    <link href="https://arxiv.org/abs/1906.10314v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.10314v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide several constructions of special unextendible entangled bases with fixed Schmidt number $k$ (SUEB$k$) in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ for $2\leq k\leq d\leq d'$. We generalize the space decomposition method in Guo [Phys. Rev. A 94, 052302 (2016)], by proposing a systematic way of constructing new SUEB$k$s in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ for $2\leq k &lt; d \leq d'$ or $2\leq k=d&lt; d'$. In addition, we give a construction of a $(pqdd'-p(dd'-N))$-number SUEB$pk$ in $\mathbb{C}^{pd}\otimes \mathbb{C}^{qd'}$ from an $N$-number SUEB$k$ in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ for $p\leq q$ by using permutation matrices. We also connect a $(d(d'-1)+m)$-number UMEB in $\mathbb{C}^{d}\otimes \mathbb{C}^{d'}$ with an unextendible partial Hadamard matrix $H_{m\times d}$ with $m&lt;d$, which extends the result in [Quantum Inf. Process. 16(3), 84 (2017)].</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-25T04:01:05Z</published>
+    <arxiv:comment>13 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Fei Shi</name>
+    </author>
+    <author>
+      <name>Xiande Zhang</name>
+    </author>
+    <author>
+      <name>Yu Guo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1905.09608v2</id>
+    <title>Unraveling the Veil of Subspace RIP Through Near-Isometry on Subspaces</title>
+    <updated>2019-09-28T19:24:43Z</updated>
+    <link href="https://arxiv.org/abs/1905.09608v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1905.09608v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dimensionality reduction is a popular approach to tackle high-dimensional data with low-dimensional nature. Subspace Restricted Isometry Property, a newly-proposed concept, has proved to be a useful tool in analyzing the effect of dimensionality reduction algorithms on subspaces. In this paper, we provide a characterization of subspace Restricted Isometry Property, asserting that matrices which act as a near-isometry on low-dimensional subspaces possess subspace Restricted Isometry Property. This points out a unified approach to discuss subspace Restricted Isometry Property. Its power is further demonstrated by the possibility to prove with this result the subspace RIP for a large variety of random matrices encountered in theory and practice, including subgaussian matrices, partial Fourier matrices, partial Hadamard matrices, partial circulant/Toeplitz matrices, matrices with independent strongly regular rows (for instance, matrices with independent entries having uniformly bounded $4+ε$ moments), and log-concave ensembles. Thus our result could extend the applicability of random projections in subspace-based machine learning algorithms including subspace clustering and allow for the application of some useful random matrices which are easier to implement on hardware or are more efficient to compute.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-05-23T12:11:02Z</published>
+    <arxiv:comment>40 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Xingyu Xv</name>
+    </author>
+    <author>
+      <name>Gen Li</name>
+    </author>
+    <author>
+      <name>Yuantao Gu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1808.09631v3</id>
+    <title>On linear hypersingular Boltzmann transport equation and its variational formulation</title>
+    <updated>2019-02-14T08:13:03Z</updated>
+    <link href="https://arxiv.org/abs/1808.09631v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1808.09631v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>For charged particle transport the linear Boltzmann transport equation (BTE) turns out to be a partial hyper-singular integro-differential operator. This is due to the fact that the related differential cross-sections $σ(x,ω',ω,E',E)$ may have hyper-singularities. In these cases the energy integral appearing in the collision terms must be interpreted as the Hadamard finite part integral leading to hyper-singular integral operators. The article considers a refined expression for the exact transport operator and related variational formulations of the inflow initial boundary value problem for one particle equation containing hyper-singularities. We find that the exact BTE contains the first-order partial derivatives with respect to energy combined by partial Hadamard (first-order) singular integral operators. In addition, it contains the second-order partial derivatives with respect to angle and some mixed terms. The analysis will be carried out only for the so called Møller-type interaction (scattering) which is a kind of prototype of hyper-singular interactions. The generalizations to other type of collisions, such as to Bremsstrahlung, go analogously. We also expose a weak form (the variational formulation) of the hyper-singular transport problem. Another variant variational formulation decreases the level of singularities in the integration (appearing in the due bilinear form) containing only singularities of order one that is, singularities like ${1\over{E'-E}}dE' dE$. The variational formulation is an essential step in order to show the existence of generalized solutions e.g. by Lions-Lax-Milgram Theorem based methods (proceedings for solution spaces and existence theory are omitted here). The corresponding approximative transport operator is deduced. It turns out to be a CSDA-Fokker-Planck type operator.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-08-29T04:10:34Z</published>
+    <arxiv:comment>supplemented Remark 4.11, added Corollaries 4.14 and 4.16, removed unnecessary remark after Theorem 4.17, added section 6, corrected and/or supplemented minor details</arxiv:comment>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Jouko Tervo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1807.10849v1</id>
+    <title>Schur Ring, Run Structure and Periodic Compatible Binary Sequences</title>
+    <updated>2018-07-27T22:42:45Z</updated>
+    <link href="https://arxiv.org/abs/1807.10849v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1807.10849v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this paper three Schur ring are discussed, namenly: Hamming, circulant orbists and decimated circulant orbits Schur ring. By using autocorrelation function and the run structure of binary sequences we proof the relation between this Schur ring and combinatorial structures such as Hadamard matrices, periodic compatible binary sequences and perfect binary sequences. Cai proved for binary sequences that the autocorrelation function is in fact completely determined by its run structure. Also, he characterised the structure of the circulant Hadamard matrices. We characterise a more general structure, called periodic compatible binary sequences ($PComS$ for brevety), which generalises Hadamard matrices, periodic complementary binary sequences and binary sequences with $2$-level autocorrelation. Families of periodic compatibles binary sequences are presented. Also, we compute a bounds on familias $PComS$ in Hamming Schur ring. The results obtained are applied to families of $PComS$ such as circulant, with one and two circulant cores, Goethals-Seidel type and partial Hadamard matrices and perfect binary sequences.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-07-27T22:42:45Z</published>
+    <arxiv:comment>23 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ronald Orozco López</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1804.05007v3</id>
+    <title>An Approximation to Proof of the Circulant Hadamard Conjecture</title>
+    <updated>2018-05-12T15:38:10Z</updated>
+    <link href="https://arxiv.org/abs/1804.05007v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1804.05007v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Turyn prove that if a circulant Hadamard matrix of order $n$ exists then $n$ must be of the form $n=4m^{2}$ for some odd integer $m$. In this paper we use the structure constant of Schur ring of $\Z_{2}^{4m^{2}}$ to prove that there is no circulant Hadamard matrix in $\Z_{2}^{4m^{2}}$ except possibly for sequences with Hamming weight $a+b$, with $\frac{m^{2}-m}{2}\leq a\leq\frac{3m^{2}-m}{2}$ and $b=2m^{2}-m-a$ and with $\frac{m^{2}+m}{2}\leq 2m^{2}-a\leq\frac{3m^{2}+m}{2}$ and $b=m+a$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.GR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-04-12T15:24:59Z</published>
+    <arxiv:comment>7 pages, substantial text overlap eliminated</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Ronald Orozco López</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1706.00986v2</id>
+    <title>Isolated partial Hadamard matrices, and related topics</title>
+    <updated>2017-10-07T20:47:56Z</updated>
+    <link href="https://arxiv.org/abs/1706.00986v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.00986v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the isolated partial Hadamard matrices, under the assumption that the entries are roots of unity, or more generally, under the assumption that the combinatorics comes from vanishing sums of roots of unity. We first review the various conjectures on the subject, and then we present several new results, regarding notably the master Hadamard matrices, and the McNulty-Weigert construction. We discuss then the notion of isolation in some related contexts, of the magic unitary matrices, and of the quantum permutation groups, with a number of conjectures on the subject.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-03T18:07:53Z</published>
+    <arxiv:comment>24 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Open Syst. Inf. Dyn. 25 (2018), 1-27</arxiv:journal_ref>
+    <author>
+      <name>Teodor Banica</name>
+    </author>
+    <author>
+      <name>Duygu Ozteke</name>
+    </author>
+    <author>
+      <name>Lorenzo Pittau</name>
+    </author>
+    <arxiv:doi>10.1142/S1230161218500099</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/S1230161218500099" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1704.04183v2</id>
+    <title>Formal duality in finite cyclic groups</title>
+    <updated>2018-01-30T13:43:40Z</updated>
+    <link href="https://arxiv.org/abs/1704.04183v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1704.04183v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The notion of formal duality in finite Abelian groups appeared recently in relation to spherical designs, tight sphere packings, and energy minimizing configurations in Euclidean spaces. For finite cyclic groups it is conjectured that there are no primitive formally dual pairs besides the trivial one and the TITO configuration. This conjecture has been verified for cyclic groups of prime power order, as well as of square-free order. In this paper, we will confirm the conjecture for other classes of cyclic groups, namely almost all cyclic groups of order a product of two prime powers, with finitely many exceptions for each pair of primes, or whose order $N$ satisfies $p\mid\!\mid N$, where $p$ a prime satisfying the so-called self-conjugacy property with respect to $N$. For the above proofs, various tools were needed: the field descent method, used chiefly for the circulant Hadamard conjecture, the techniques of Coven &amp; Meyerowitz for sets that tile $\mathbb{Z}$ or $\mathbb{Z}_N$ by translations, dubbed herein as the polynomial method, as well as basic number theory of cyclotomic fields, especially the splitting of primes in a given cyclotomic extension.</summary>
+    <category term="math.NT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-04-13T15:49:27Z</published>
+    <arxiv:comment>31 pages. Incorporated referee's suggestions (minor edits). Accepted for publication in Constructive Approximation</arxiv:comment>
+    <arxiv:primary_category term="math.NT"/>
+    <arxiv:journal_ref>Constructive Approximation, Volume 49, Issue 3, pp 607-652 (2019)</arxiv:journal_ref>
+    <author>
+      <name>Romanos Diogenes Malikiosis</name>
+    </author>
+    <arxiv:doi>10.1007/s00365-018-9421-y</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00365-018-9421-y" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1702.00077v1</id>
+    <title>A note on "The Cartan-Hadamard conjecture and the Little Prince"</title>
+    <updated>2017-01-31T22:34:20Z</updated>
+    <link href="https://arxiv.org/abs/1702.00077v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1702.00077v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide elementary proofs of Lemmas 7.1 and 7.4 appearing in "The Cartan-Hadamard conjecture and the Little Prince", by B. Kloeckner and G. Kuperberg. The Lemmas play an important role in the derivation of novel isoperimetric inequalities. The original proofs relied on Sage, a symbolic algebra package, to factor certain algebraic varieties into irreducible components.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-01-31T22:34:20Z</published>
+    <arxiv:comment>3 pages</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <author>
+      <name>Spyridon Michalakis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1611.02752v1</id>
+    <title>Row Cones, Perron Similarities, and Nonnegative Spectra</title>
+    <updated>2016-11-08T22:39:24Z</updated>
+    <link href="https://arxiv.org/abs/1611.02752v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1611.02752v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In further pursuit of the diagonalizable \emph{real nonnegative inverse eigenvalue problem} (RNIEP), we study the relationship between the \emph{row cone} $\mathcal{C}_r(S)$ and the \emph{spectracone} $\mathcal{C}(S)$ of a Perron similarity $S$. In the process, a new kind of matrix, \emph{row Hadamard conic} (RHC), is defined and related to the D-RNIEP. Characterizations are given when $\mathcal{C}_r(S) = \mathcal{C}(S)$, and explicit examples are given for all possible set-theoretic relationships between the two cones. The symmetric NIEP is the special case of the D-RNIEP in which the Perron similarity $S$ is also orthogonal.</summary>
+    <category term="math.SP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-11-08T22:39:24Z</published>
+    <arxiv:primary_category term="math.SP"/>
+    <arxiv:journal_ref>Linear Multilinear Algebra, 65(10):2124-2130, 2017</arxiv:journal_ref>
+    <author>
+      <name>C. R. Johnson</name>
+    </author>
+    <author>
+      <name>Pietro Paparella</name>
+    </author>
+    <arxiv:doi>10.1080/03081087.2017.1329269</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/03081087.2017.1329269" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1611.01638v2</id>
+    <title>Sharp isoperimetric inequalities for small volumes in complete noncompact Riemannian manifolds of bounded geometry involving the scalar curvature</title>
+    <updated>2016-11-11T23:06:42Z</updated>
+    <link href="https://arxiv.org/abs/1611.01638v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1611.01638v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide an isoperimetric comparison theorem for small volumes in an $n$-dimensional Riemannian manifold $(M^n,g)$ with strong bounded geometry, as in Definition $2.3$, involving the scalar curvature function. Namely in strong bounded geometry, if the supremum of scalar curvature function $S_g&lt;n(n-1)k_0$ for some $k_0\in\mathbb{R}$, then for small volumes the isoperimetric profile of $(M^n,g)$ is less then or equal to the isoperimetric profile of $\mathbb{M}^n_{k_0}$ the complete simply connected space form of constant sectional curvature $k_0$. This work generalizes Theorem $2$ of [Dru02b] in which the same result was proved in the case where $(M^n, g)$ is assumed to be just compact. As a consequence of our result we give an asymptotic expansion in Puiseux's series up to the second nontrivial term of the isoperimetric profile function for small volumes. Finally, as a corollary of our isoperimetric comparison result, it is shown, in the special case of manifolds with strong bounded geometry, and $S_g&lt;n(n-1)k_0$ that for small volumes the Aubin-Cartan-Hadamard's Conjecture in any dimension $n$ is true.</summary>
+    <category term="math.DG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-11-05T12:17:47Z</published>
+    <arxiv:comment>72 pages, 1 figure. Some typos and cut paste errors are corrected a new entry in the bibliography is added</arxiv:comment>
+    <arxiv:primary_category term="math.DG"/>
+    <arxiv:journal_ref>International Mathematics Research Notices, 2018</arxiv:journal_ref>
+    <author>
+      <name>Stefano Nardulli</name>
+    </author>
+    <author>
+      <name>Luis Eduardo Osorio Acevedo</name>
+    </author>
+    <arxiv:doi>10.1093/imrn/rny131</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/imrn/rny131" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1604.08665v1</id>
+    <title>Connecting the UMEB in $\mathbb{C}^{d}\bigotimes\mathbb{C}^{d}$ with partial Hadamard matrices</title>
+    <updated>2016-04-29T01:36:29Z</updated>
+    <link href="https://arxiv.org/abs/1604.08665v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1604.08665v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the unextendible maximally entangled bases (UMEB) in $\mathbb{C}^{d}\bigotimes\mathbb{C}^{d}$ and connect it with the partial Hadamard matrix. Firstly, we show that for a given special UMEB in $\mathbb{C}^{d}\bigotimes\mathbb{C}^{d}$, there is a partial Hadamard matrix can not extend to a complete Hadamard matrix in $\mathbb{C}^{d}$. As a corollary, any $(d-1)\times d$ partial Hadamard matrix can extend to a complete Hadamard matrix. Then we obtain that for any $d$ there is an UMEB except $d=p\ \text{or}\ 2p$, where $p\equiv 3\mod 4$ and $p$ is a prime. Finally, we argue that there exist different kinds of constructions of UMEB in $\mathbb{C}^{nd}\bigotimes\mathbb{C}^{nd}$ for any $n\in \mathbb{N}$ and $d=3\times5 \times7$.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-04-29T01:36:29Z</published>
+    <arxiv:comment>6 pages, no figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Yan-Ling Wang</name>
+    </author>
+    <author>
+      <name>Mao-Sheng Li</name>
+    </author>
+    <author>
+      <name>Shao-Ming Fei</name>
+    </author>
+    <author>
+      <name>Zhu-Jun Zheng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1603.05704v2</id>
+    <title>A generalization of circulant Hadamard and conference matrices</title>
+    <updated>2019-02-02T17:00:25Z</updated>
+    <link href="https://arxiv.org/abs/1603.05704v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1603.05704v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the existence and construction of circulant matrices $C$ of order $n\geq2$ with diagonal entries $d\geq0$, off-diagonal entries $\pm1$ and mutually orthogonal rows. These matrices generalize circulant conference ($d=0$) and circulant Hadamard ($d=1$) matrices. We demonstrate that matrices $C$ exist for every order $n$ and for $d$ chosen such that $n=2d+2$, and we find all solutions $C$ with this property. Furthermore, we prove that if $C$ is symmetric, or $n-1$ is prime, or $d$ is not an odd integer, then necessarily $n=2d+2$. Finally, we conjecture that the relation $n=2d+2$ holds for every matrix $C$, which generalizes the circulant Hadamard conjecture. We support the proposed conjecture by computing all the existing solutions up to $n=50$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-03-17T21:56:38Z</published>
+    <arxiv:comment>21 pages; revised version, text partly rewritten, exposition improved, mistakes and typos corrected</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Linear Algebra Appl. 569 (2019) 241-265</arxiv:journal_ref>
+    <author>
+      <name>Ondřej Turek</name>
+    </author>
+    <author>
+      <name>Dardo Goyeneche</name>
+    </author>
+    <arxiv:doi>10.1016/j.laa.2019.01.018</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.laa.2019.01.018" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1505.07090v1</id>
+    <title>A note on cover free families</title>
+    <updated>2015-05-26T19:41:00Z</updated>
+    <link href="https://arxiv.org/abs/1505.07090v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1505.07090v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let N((r,w;d),t) denote the minimum number of points in a (r,w;d)-cover-free family having t blocks. Hajiabolhassan and Moazami (2012)[6] showed that the Hadamard conjecture is equivalent to confirm N((1,1;d)4d-1)=4d-1. Hence, it is a challenging and interesting problem to determine the exact value of N((r,w;d),t). In this paper, we determine the exact value of N((r,w;d),t) for every r, w, where r+w&lt;t+1 and some d.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-05-26T19:41:00Z</published>
+    <arxiv:comment>arXiv admin note: substantial text overlap with arXiv:1410.4361</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Mehdi Azadimotlagh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1501.06749v1</id>
+    <title>Equivalences of ${\mathbb Z} _t \times {\mathbb Z}_2^2$-cocyclic Hadamard matrices</title>
+    <updated>2015-01-27T11:43:24Z</updated>
+    <link href="https://arxiv.org/abs/1501.06749v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1501.06749v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>One of the most promising structural approaches to resolving the Hadamard Conjecture uses the family of cocyclic matrices over ${\mathbb Z} _t \times {\mathbb Z}_2^2$. Two types of equivalence relations for classifying cocyclic matrices over ${\mathbb Z} _t \times {\mathbb Z}_2^2$ have been found. Any cocyclic matrix equivalent by either of these relations to a Hadamard matrix will also be Hadamard.
+  One type, based on algebraic relations between cocycles over any finite group, has been known for some time. Recently, and independently, a second type, based on four geometric relations between diagrammatic visualisations of cocyclic matrices over ${\mathbb Z} _t \times {\mathbb Z}_2^2$, has been found. Here we translate the algebraic equivalences to diagrammatic equivalences and show one of the diagrammatic equivalences cannot be obtained this way. This additional equivalence is shown to be the geometric translation of matrix transposition.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-01-27T11:43:24Z</published>
+    <arxiv:comment>12 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>V. Alvarez</name>
+    </author>
+    <author>
+      <name>F. Gudiel</name>
+    </author>
+    <author>
+      <name>M. B. Guemes</name>
+    </author>
+    <author>
+      <name>K. J. Horadam</name>
+    </author>
+    <author>
+      <name>A. Rao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1501.06235v7</id>
+    <title>Probabilistic lower bounds on maximal determinants of binary matrices</title>
+    <updated>2016-10-25T04:16:48Z</updated>
+    <link href="https://arxiv.org/abs/1501.06235v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1501.06235v7" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let ${\mathcal D}(n)$ be the maximal determinant for $n \times n$ $\{\pm 1\}$-matrices, and $\mathcal R(n) = {\mathcal D}(n)/n^{n/2}$ be the ratio of ${\mathcal D}(n)$ to the Hadamard upper bound. Using the probabilistic method, we prove new lower bounds on ${\mathcal D}(n)$ and $\mathcal R(n)$ in terms of $d = n-h$, where $h$ is the order of a Hadamard matrix and $h$ is maximal subject to $h \le n$. For example, $\mathcal R(n) &gt; (πe/2)^{-d/2}$ if $1 \le d \le 3$, and $\mathcal R(n) &gt; (πe/2)^{-d/2}(1 - d^2(π/(2h))^{1/2})$ if $d &gt; 3$. By a recent result of Livinskyi, $d^2/h^{1/2} \to 0$ as $n \to \infty$, so the second bound is close to $(πe/2)^{-d/2}$ for large $n$. Previous lower bounds tended to zero as $n \to \infty$ with $d$ fixed, except in the cases $d \in \{0,1\}$. For $d \ge 2$, our bounds are better for all sufficiently large $n$. If the Hadamard conjecture is true, then $d \le 3$, so the first bound above shows that $\mathcal R(n)$ is bounded below by a positive constant $(πe/2)^{-3/2} &gt; 0.1133$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-01-26T02:19:57Z</published>
+    <arxiv:comment>17 pages, 2 tables, 24 references. Shorter version of arXiv:1402.6817v4. Typos corrected in v2 and v3, new Lemma 7 in v4, updated references in v5, added Remark 2.8 and a reference in v6, updated references in v7</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <arxiv:journal_ref>Australasian Journal of Combinatorics 66 (2016), 350-364</arxiv:journal_ref>
+    <author>
+      <name>Richard P. Brent</name>
+    </author>
+    <author>
+      <name>Judy-anne H. Osborn</name>
+    </author>
+    <author>
+      <name>Warren D. Smith</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1409.7198v1</id>
+    <title>A Walsh-Fourier approach to the circulant Hadamard conjecture</title>
+    <updated>2014-09-25T10:00:34Z</updated>
+    <link href="https://arxiv.org/abs/1409.7198v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1409.7198v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We describe an approach to the circulant Hadamard conjecture based on Walsh-Fourier analysis. We show that the existence of a circulant Hadamard matrix of order $n$ is equivalent to the existence of a non-trivial solution of a certain homogenous linear system of equations. Based on this system, a possible way of proving the conjecture is proposed.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-09-25T10:00:34Z</published>
+    <arxiv:comment>8 pages</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>M. Matolcsi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1409.0148v4</id>
+    <title>Hadamard matrices modulo p and small modular Hadamard matrices</title>
+    <updated>2015-06-11T04:37:26Z</updated>
+    <link href="https://arxiv.org/abs/1409.0148v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1409.0148v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We use modular symmetric designs to study the existence of Hadamard matrices modulo certain primes. We solve the $7$-modular and $11$-modular versions of the Hadamard conjecture for all but a finite number of cases. In doing so, we state a conjecture for a sufficient condition for the existence of a $p$-modular Hadamard matrix for all but finitely many cases. When $2$ is a primitive root of a prime $p$, we conditionally solve this conjecture and therefore the $p$-modular version of the Hadamard conjecture for all but finitely many cases when $p \equiv 3 \pmod{4}$, and prove a weaker result for $p \equiv 1 \pmod{4}$. Finally, we look at constraints on the existence of $m$-modular Hadamard matrices when the size of the matrix is small compared to $m$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-08-30T18:55:32Z</published>
+    <arxiv:comment>14 pages; to appear in the Journal of Combinatorial Designs; proofs of Lemma 4.7 and Theorem 5.2 altered in response to referees' comments</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Vivian Kuperberg</name>
+      <arxiv:affiliation>Cornell University</arxiv:affiliation>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1408.1308v1</id>
+    <title>Sharp Morrey-Sobolev inequalities on complete Riemannian Manifolds</title>
+    <updated>2014-08-06T14:54:47Z</updated>
+    <link href="https://arxiv.org/abs/1408.1308v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1408.1308v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Two Morrey-Sobolev inequalities (with support-bound and $L^1-$bound, respectively) are investigated on complete Riemannian manifolds with their sharp constants in $\mathbb R^n$. We prove the following results in both cases:
+  $\bullet$ If $(M,g)$ is a {\it Cartan-Hadamard manifold} which verifies the $n-$dimensional Cartan-Hadamard conjecture, sharp Morrey-Sobolev inequalities hold on $(M,g)$. Moreover, extremals exist if and only if $(M,g)$ is isometric to the standard Euclidean space $(\mathbb R^n,e)$.
+  $\bullet$ If $(M,g)$ has {\it non-negative Ricci curvature}, $(M,g)$ supports the sharp Morrey-Sobolev inequalities if and only if $(M,g)$ is isometric to $(\mathbb R^n,e)$.</summary>
+    <category term="math.AP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-08-06T14:54:47Z</published>
+    <arxiv:comment>15 pages, in press (Potential Analysis, 2014)</arxiv:comment>
+    <arxiv:primary_category term="math.AP"/>
+    <author>
+      <name>Alexandru Kristály</name>
+    </author>
+    <arxiv:doi>10.1007/s11118-014-9427-4</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s11118-014-9427-4" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1407.4552v3</id>
+    <title>An Asymptotic Formula for the Number of Balanced Incomplete Block Design Incidence Matrices</title>
+    <updated>2016-02-17T16:49:35Z</updated>
+    <link href="https://arxiv.org/abs/1407.4552v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1407.4552v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We identify a relationship between a random walk on a certain Euclidean lattice and incidence matrices of balanced incomplete block designs. We then compute the return probability of the random walk and use it to obtain the asymptotic number of BIBD incidence matrices (as the number of columns increases). Our strategy is similar in spirit to the one used by de Launey and Levin to count partial Hadamard matrices.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-07-17T04:27:04Z</published>
+    <arxiv:comment>32 pages; this version corrects typographical errors and includes some clarifications</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Aaron M. Montgomery</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1406.4289v1</id>
+    <title>Physical aspects of oracles for randomness, and Hadamard's conjecture</title>
+    <updated>2014-06-17T09:30:12Z</updated>
+    <link href="https://arxiv.org/abs/1406.4289v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1406.4289v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We analyze the physical aspects and origins of currently proposed oracles for (absolute) randomness.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-06-17T09:30:12Z</published>
+    <arxiv:comment>10 pages, 3 figures. arXiv admin note: substantial text overlap with arXiv:1405.1405</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>C.S. Calude et al. (Eds.), Gruska Festschrift, LNCS 8808, pp. 223-230, 2014</arxiv:journal_ref>
+    <author>
+      <name>Karl Svozil</name>
+    </author>
+    <arxiv:doi>10.1007/978-3-319-13350-8_17</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/978-3-319-13350-8_17" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1404.3586v2</id>
+    <title>Genuinely multipartite entangled states and orthogonal arrays</title>
+    <updated>2014-07-18T20:58:31Z</updated>
+    <link href="https://arxiv.org/abs/1404.3586v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1404.3586v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A pure quantum state of N subsystems with d levels each is called k-multipartite maximally entangled state, written k-uniform, if all its reductions to k qudits are maximally mixed. These states form a natural generalization of N-qudits GHZ states which belong to the class 1-uniform states. We establish a link between the combinatorial notion of orthogonal arrays and k-uniform states and prove the existence of several new classes of such states for N-qudit systems. In particular, known Hadamard matrices allow us to explicitly construct 2-uniform states for an arbitrary number of N&gt;5 qubits. We show that finding a different class of 2-uniform states would imply the Hadamard conjecture, so the full classification of 2-uniform states seems to be currently out of reach. Additionally, single vectors of another class of 2-uniform states are one-to-one related to maximal sets of mutually unbiased bases. Furthermore, we establish links between existence of k-uniform states, classical and quantum error correction codes and provide a novel graph representation for such states.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-04-14T14:04:46Z</published>
+    <arxiv:comment>24 pages, 7 figures. Comments are very welcome!</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. A 90, 022316 (2014)</arxiv:journal_ref>
+    <author>
+      <name>Dardo Goyeneche</name>
+    </author>
+    <author>
+      <name>Karol Zyczkowski</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevA.90.022316</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevA.90.022316" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1402.6817v6</id>
+    <title>Lower bounds on maximal determinants of binary matrices via the probabilistic method</title>
+    <updated>2016-10-25T04:43:07Z</updated>
+    <link href="https://arxiv.org/abs/1402.6817v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1402.6817v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Let $D(n)$ be the maximal determinant for $n \times n$ $\{\pm 1\}$-matrices, and ${\mathcal R}(n) = D(n)/n^{n/2}$ be the ratio of $D(n)$ to the Hadamard upper bound. We give several new lower bounds on ${\mathcal R}(n)$ in terms of $d$, where $n = h+d$, $h$ is the order of a Hadamard matrix, and $h$ is maximal subject to $h \le n$. A relatively simple bound is \[{\mathcal R}(n) \ge \left(\frac{2}{πe}\right)^{d/2}
+  \left(1 - d^2\left(\fracπ{2h}\right)^{1/2}\right)
+  \;\text{ for all }\; n \ge 1.\] An asymptotically sharper bound is \[{\mathcal R}(n) \ge \left(\frac{2}{πe}\right)^{d/2}
+  \exp\left(d\left(\fracπ{2h}\right)^{1/2} +
+  \; O\left(\frac{d^{5/3}}{h^{2/3}}\right)\right).\] We also show that \[{\mathcal R}(n) \ge \left(\frac{2}{πe}\right)^{d/2}\] if $n \ge n_0$ and $n_0$ is sufficiently large, the threshold $n_0$ being independent of $d$, or for all $n\ge 1$ if $0 \le d \le 3$ (which would follow from the Hadamard conjecture). The proofs depend on the probabilistic method, and generalise previous results that were restricted to the cases $d=0$ and $d=1$.</summary>
+    <category term="math.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-02-27T08:03:41Z</published>
+    <arxiv:comment>37 pages, 2 tables, 59 references. Added some references in v2, fixed typos in v3 and v4, added footnote 2 on page 13 re proof of Lemma 12 in v5, revised footnote 2 in v6</arxiv:comment>
+    <arxiv:primary_category term="math.CO"/>
+    <author>
+      <name>Richard P. Brent</name>
+    </author>
+    <author>
+      <name>Judy-anne H. Osborn</name>
+    </author>
+    <author>
+      <name>Warren D. Smith</name>
+    </author>
+  </entry>
+</feed>

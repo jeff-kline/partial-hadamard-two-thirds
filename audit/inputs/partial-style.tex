@@ -1,0 +1,22 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.95in,headheight=15pt,headsep=18pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,xcolor}
+\usepackage[expansion=false]{microtype}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal]{hyperref}
+\definecolor{sea}{HTML}{006961}
+\definecolor{ink}{HTML}{152E43}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\heading}[1]{\par\medskip{\sffamily\bfseries\LARGE\color{ink}#1\par}\smallskip}
+\newcommand{\sub}[1]{\par\smallskip{\bfseries\large\color{sea}#1\par}\nopagebreak}
+\newcommand{\claim}[1]{\par\smallskip\noindent\colorbox{sea!7}{\parbox{\dimexpr\linewidth-2\fboxsep-12pt\relax}{\vspace{3pt}\leftskip=6pt\rightskip=6pt #1\par\vspace{3pt}}}\par\smallskip}
+\newcommand{\F}{\mathbb F}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\DeclareMathOperator{\rk}{rank}
+\DeclareMathOperator{\im}{im}
+\newcommand{\startnote}[1]{\pagestyle{myheadings}\markright{\textcolor{sea}{\small\sffamily HADAMARD MATRICES \quad / \quad #1}}\small{\sffamily\color{ink}WORKING NOTE \quad 14 DECEMBER 2026 \quad / \quad PRELIMINARY}\normalsize}
+\raggedbottom
