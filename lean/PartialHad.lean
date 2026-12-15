@@ -1,0 +1,9 @@
+import PartialHad.Basic
+import PartialHad.Tensor
+import PartialHad.Criterion
+import PartialHad.Replace
+import PartialHad.Seed
+import PartialHad.Parity
+import PartialHad.Paley
+import PartialHad.Repair
+import PartialHad.Theorems
