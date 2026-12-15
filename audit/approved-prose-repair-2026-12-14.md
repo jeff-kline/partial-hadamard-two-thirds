@@ -27,3 +27,7 @@ Topics: analytic-number-theory, character-sums, combinatorics, experimental-math
 - Abstract and README, last sentence: "When $n\equiv4\pmod 8$, these arrays cannot gain a row until at least $n^{1/12}(\log n)^{-\varepsilon/4}/4$ of their rows are deleted, although larger orthogonal arrays exist at the same length; the proof uses Weil's bound for character sums."
 - Section 7.1: the one-row certificate of maximality for $E$ replaces the description of the search; README bullet "whose maximality has a short certificate".
 - The author asked not to tag yet: the abstract is to be reviewed again.
+
+## Lean wording (approved 14 December 2026)
+
+The author approved the paper's "Formal verification" paragraph (Section 9) and the README Lean paragraph as committed in 904018e, and the push of the Lean merge to `main`. The optional abstract sentence on Lean was not adopted; the abstract is unchanged. The tag and release remain on hold.
