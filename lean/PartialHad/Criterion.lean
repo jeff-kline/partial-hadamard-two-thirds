@@ -38,12 +38,52 @@ theorem criterion_isMaximal {h t s₀ s₁ : ℕ}
     IsMaximal (array S v₀ v₁ P₀ P₁) := by
   sorry
 
-/-- The smallest instance: `h = 1`, `t = 2`.  Its core `S = 6 • 1` is not a sign matrix; the
-instance only shows that the hypotheses of `criterion_isMaximal` can be met together. -/
-theorem criterion_instance :
-    IsMaximal (array (h := 1) (t := 2) (s₀ := 4) (s₁ := 4)
-      (6 • (1 : Matrix (Fin 1 × Fin 2) (Fin 1 × Fin 2) ℤ)) ![1, 1] ![1, -1]
-      !![1, 1, 1, 1] !![1, 1, 1, 1]) := by
+/-! ### The smallest instance: `h = 1`, `t = 2`
+
+The core `S = 6 • 1` is not a sign matrix; the instance only shows that the hypotheses of
+`criterion_isMaximal` can be met together. -/
+
+/-- Core `S = 6 • 1`. -/
+def instS : Matrix (Fin 1 × Fin 2) (Fin 1 × Fin 2) ℤ := (6 : ℤ) • 1
+/-- `v₀ = (1, 1)`. -/
+def instV0 : Fin 2 → ℤ := ![1, 1]
+/-- `v₁ = (1, -1)`. -/
+def instV1 : Fin 2 → ℤ := ![1, -1]
+/-- `P₀ = P₁ = (1 1 1 1)`. -/
+def instP : Matrix (Fin 1) (Fin 4) ℤ := !![1, 1, 1, 1]
+/-- `T₀ = T₁ = (3)`. -/
+def instT : Matrix (Fin 1) (Fin 1) ℤ := !![3]
+
+/-- Every hypothesis of `criterion_isMaximal` holds for the instance data
+(`h = 1`, `t = 2`, `s₀ = s₁ = 4`, `μ₀ = μ₁ = 9`). -/
+theorem criterion_instance_hyps :
+    0 < 2 ∧ IsSignVec instV0 ∧ IsSignVec instV1 ∧ instV0 ⬝ᵥ instV1 = 0 ∧
+    IsSignMat instP ∧ IsSignMat instP ∧
+    instP * instPᵀ = ((4 : ℕ) : ℤ) • (1 : Matrix (Fin 1) (Fin 1) ℤ) ∧
+    instP * instPᵀ = ((4 : ℕ) : ℤ) • (1 : Matrix (Fin 1) (Fin 1) ℤ) ∧
+    4 ∣ (4 : ℕ) ∧ 4 ∣ (4 : ℕ) ∧
+    instS.det ≠ 0 ∧
+    instS * Matrix.kronecker (1 : Matrix (Fin 1) (Fin 1) ℤ) (Matrix.vecMulVec instV0 instV0) =
+      Matrix.kronecker (1 : Matrix (Fin 1) (Fin 1) ℤ) (Matrix.vecMulVec instV0 instV0) * instS ∧
+    instS * Matrix.kronecker (1 : Matrix (Fin 1) (Fin 1) ℤ) (Matrix.vecMulVec instV1 instV1) =
+      Matrix.kronecker (1 : Matrix (Fin 1) (Fin 1) ℤ) (Matrix.vecMulVec instV1 instV1) * instS ∧
+    (∀ a : Fin 1 → ℤ, instS *ᵥ (fun p => a p.1 * instV0 p.2) =
+      fun p => 2 * (instT *ᵥ a) p.1 * instV0 p.2) ∧
+    (∀ a : Fin 1 → ℤ, instS *ᵥ (fun p => a p.1 * instV1 p.2) =
+      fun p => 2 * (instT *ᵥ a) p.1 * instV1 p.2) ∧
+    instT * instTᵀ = (9 : ℤ) • (1 : Matrix (Fin 1) (Fin 1) ℤ) ∧ Odd (9 : ℤ) ∧
+    instT * instTᵀ = (9 : ℤ) • (1 : Matrix (Fin 1) (Fin 1) ℤ) ∧ Odd (9 : ℤ) ∧
+    ((4 : ℕ) : ℤ) ^ 2 < 4 * ((1 : ℕ) : ℤ) * 9 ∧ ((4 : ℕ) : ℤ) ^ 2 < 4 * ((1 : ℕ) : ℤ) * 9 := by
   sorry
+
+/-- The smallest instance is maximal, by `criterion_isMaximal` applied to
+`criterion_instance_hyps`. -/
+theorem criterion_instance :
+    IsMaximal (array (h := 1) (t := 2) (s₀ := 4) (s₁ := 4) instS instV0 instV1 instP instP) := by
+  obtain ⟨ht, hv₀, hv₁, hv, hP₀, hP₁, hPP₀, hPP₁, h4₀, h4₁, hS, hc₀, hc₁, hT₀, hT₁, hTT₀, hμ₀,
+    hTT₁, hμ₁, hb₀, hb₁⟩ := criterion_instance_hyps
+  exact criterion_isMaximal (h := 1) (t := 2) (s₀ := 4) (s₁ := 4) instS instV0 instV1 instP instP
+    instT instT 9 9 ht hv₀ hv₁ hv hP₀ hP₁ hPP₀ hPP₁ h4₀ h4₁ hS hc₀ hc₁ hT₀ hT₁ hTT₀ hμ₀ hTT₁ hμ₁
+    hb₀ hb₁
 
 end PartialHad

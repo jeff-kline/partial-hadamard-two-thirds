@@ -15,3 +15,8 @@ import PartialHad
 #print axioms PartialHad.no_net_gain
 #print axioms PartialHad.no_net_gain_le_two
 #print axioms PartialHad.paley20_instance
+#print axioms PartialHad.paley20_applies
+#print axioms PartialHad.criterion_instance_hyps
+#print axioms PartialHad.goZero_sound
+#print axioms PartialHad.goZero_certU
+#print axioms PartialHad.replaced_inl

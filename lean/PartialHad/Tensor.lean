@@ -10,6 +10,22 @@ vector is orthogonal to every row. -/
 theorem tensor_isMaximal {m n k : Type*} [Fintype n] [Fintype k] [DecidableEq k] [Nonempty k]
     (A : Matrix m n ℤ) (H : Matrix k k ℤ) (hH : H.det ≠ 0) (hA : IsMaximal A) :
     IsMaximal (Matrix.kronecker H A) := by
-  sorry
+  unfold IsMaximal
+  intro x hx h
+  have hy : ∀ b : m, (fun i : k => ∑ j, A b j * x (i, j)) = 0 := by
+    intro b
+    apply Matrix.eq_zero_of_mulVec_eq_zero hH
+    funext a
+    have h' := congrFun h (a, b)
+    simp only [Matrix.mulVec, dotProduct, Fintype.sum_prod_type, Matrix.kronecker_apply,
+      Pi.zero_apply] at h' ⊢
+    rw [← h']
+    refine Finset.sum_congr rfl fun i _ => ?_
+    rw [Finset.mul_sum]
+    exact Finset.sum_congr rfl fun j _ => by ring
+  obtain ⟨i₀⟩ := ‹Nonempty k›
+  refine hA (fun j => x (i₀, j)) (fun j => hx _) ?_
+  funext b
+  simpa [Matrix.mulVec, dotProduct] using congrFun (hy b) i₀
 
 end PartialHad
