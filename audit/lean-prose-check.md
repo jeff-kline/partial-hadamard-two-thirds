@@ -1,0 +1,20 @@
+# Lean prose-versus-code check (14 December 2026)
+
+Auditor: process-separated Claude Sonnet agent, cold, read-only, against the Lean source in `lean/` and CI run 49448149299. Scope: every sentence describing the formalization in `paper/main.tex` (paragraph "Formal verification", Section 9), `README.md` (Paper and verification), `VERIFICATION.md` (Lean formalization) and the `Makefile` `lean` target.
+
+First pass (commit 258a250): PASS WITH CHANGES. Findings and dispositions:
+
+| Finding | Label | Disposition |
+|---|---|---|
+| "Young's block relations as hypotheses" loose | documentation | Hypotheses of `criterion_isMaximal` listed in paper terms |
+| "invertible matrix" imprecise over the integers (Lean: det ≠ 0) | documentation | "nonsingular integer matrix" |
+| "one row group" loose | documentation | "the rows $W\otimes h$, for a chosen set of rows $h$, by $E\otimes h$" |
+| Section 6 parenthetical omits hypotheses (maximality, $n\equiv4$ mod 8, Weil bound) | documentation (overstated) | Full hypothesis list in the paper |
+| "for $k\le2$ it is unconditional" overstated (only the Weil hypothesis is discharged) | documentation (overstated) | Reworded in paper and README |
+| Route sentence could be read as covering the Paley-run lemma | documentation | Names the final independence step |
+| "residual", "column counts" not paper terms | documentation | Replaced by the run-constancy statement and the two inequalities |
+| VERIFICATION "merged unchanged" (lakefile version changed) | documentation (misdescribed) | States the one change |
+
+Recheck of the revised sentences: PASS WITH CHANGES. Three omissions (criterion hypotheses on $v_j$, $P_j$, $4\mid s_j$, $T_j$ integral; the size condition $(N-1)B<\lvert\F\rvert-k$; odd characteristic in the $k\le2$ case), all applied in the agent's suggested form. README and VERIFICATION sentences SUPPORTED.
+
+Verdict: PASS (after the changes above; final text pending author approval).
