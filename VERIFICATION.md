@@ -11,4 +11,8 @@ The release manifest gives SHA-256 digests of the tracked files. Run `shasum -a 
 
 ## Candidate record
 
-The working note from which the paper was prepared is frozen in [`audit/inputs/`](audit/inputs/) with [SHA-256 digests](audit/inputs/FROZEN-2026-12-14.sha256). The reading copy `paper/main.pdf` has SHA-256 `f5cad8c962a9e0f17593cfeb4892dbdccbb3a3185ae3df0ebc993a4ffd3a3996`.
+The working note from which the paper was prepared is frozen in [`audit/inputs/`](audit/inputs/) with [SHA-256 digests](audit/inputs/FROZEN-2026-12-14.sha256). The reading copy `paper/main.pdf` has SHA-256 `29008289068ce636e58290dffb216a6f2b03c5d4755e5a9b8ea551c594c73252`.
+
+## Lean formalization
+
+`make lean` builds the Lean 4 project in `lean/` (Lean v4.36.0, Mathlib pinned in `lean/lake-manifest.json`) and prints the axioms of the 20 declarations listed in `lean/PartialHadAudit.lean`. It was not run on the author's laptop (no Lean install, and the Mathlib cache is several gigabytes); the evidence is GitHub Actions run 49448149299 on commit c0ea942 of branch `lean` (merged unchanged into `main`): build job 2m07s, success, no placeholders, and every listed declaration depends only on `propext`, `Classical.choice` and `Quot.sound`. The statement-fidelity audits are `audit/lean-fidelity-R1.md` and `audit/lean-fidelity-R2.md`.

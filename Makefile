@@ -1,4 +1,4 @@
-.PHONY: verify verify-node paper
+.PHONY: verify verify-node paper lean
 PYTHON ?= python3
 PDFLATEX ?= pdflatex
 export SOURCE_DATE_EPOCH = 1797271200
@@ -16,6 +16,10 @@ verify:
 # Optional: the original Node.js check of the same array (Node 18 or later).
 verify-node:
 	@node code/seed_check.mjs
+
+# Lean 4 formalization: needs elan; downloads the Mathlib cache (several GB), then builds and prints axioms.
+lean:
+	cd lean && lake exe cache get && lake build PartialHad && lake env lean PartialHadAudit.lean
 
 paper:
 	@mkdir -p build
