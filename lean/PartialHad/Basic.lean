@@ -18,4 +18,13 @@ def IsSignMat {m n : Type*} (A : Matrix m n ℤ) : Prop := ∀ i j, A i j = 1 �
 def IsMaximal {m n : Type*} [Fintype n] (A : Matrix m n ℤ) : Prop :=
   ∀ x : n → ℤ, IsSignVec x → A *ᵥ x ≠ 0
 
+/-- A sign vector has squared norm equal to its length. -/
+lemma dot_self_sign {ι : Type*} [Fintype ι] {v : ι → ℤ} (hv : IsSignVec v) :
+    v ⬝ᵥ v = (Fintype.card ι : ℤ) := by
+  have h : ∀ i, v i * v i = 1 := by
+    intro i
+    rcases hv i with h | h <;> rw [h] <;> norm_num
+  simp only [dotProduct, h]
+  simp
+
 end PartialHad

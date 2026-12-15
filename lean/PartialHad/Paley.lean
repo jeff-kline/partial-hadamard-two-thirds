@@ -194,8 +194,8 @@ lemma indep (a : Fin s ↪ F) (B : ℤ) (hW : WeilBound a B)
       simp [hcor]
     rw [h2, ← Int.cast_abs]
     exact_mod_cast h1
-  have hsplit : w S₀ * cor S₀ + ∑ S ∈ (smallSets s).erase S₀, w S * cor S = 0 := by
-    rw [Finset.add_sum_erase _ _ hS₀]; exact hzero
+  have hsplit : w S₀ * cor S₀ + ∑ S ∈ (smallSets s).erase S₀, w S * cor S = 0 :=
+    (Finset.add_sum_erase (smallSets s) (fun S => w S * cor S) hS₀).trans hzero
   have hc1 : 1 ≤ (smallSets s).card := Finset.card_pos.mpr ⟨S₀, hS₀⟩
   have hcs : (((smallSets s).erase S₀).card : ℚ) = ((smallSets s).card : ℚ) - 1 := by
     rw [Finset.card_erase_of_mem hS₀, Nat.cast_sub hc1]; simp
@@ -266,7 +266,7 @@ lemma dlt_eq_single (i : Fin s) (p q : Option (Fin s)) :
         have := congrArg Finset.card h
         rw [Finset.card_pair hjk, Finset.card_singleton] at this
         omega
-      · rintro (⟨h, _⟩ | ⟨h, _⟩) <;> simp at h
+      · rintro (⟨h, _⟩ | ⟨_, h⟩) <;> simp at h
 
 /-- Coefficient vector `(c, u)` indexed by `Option (Fin s)`. -/
 def vv (c : ℚ) (u : Fin s → ℚ) : Option (Fin s) → ℚ
@@ -291,7 +291,10 @@ lemma psi_mul (a : Fin s ↪ F) (z : F) (hz : z ∉ Set.range a) (p q : Option (
         have := quadraticChar_sq_one hne
         rw [pow_two] at this
         exact_mod_cast this
-      simp [psi, dlt, gProd, hsq]
+      have e1 : dlt (some i) (some i) = (∅ : Finset (Fin s)) := by simp [dlt]
+      have e2 : gProd a (∅ : Finset (Fin s)) z = 1 := by simp [gProd]
+      rw [e1, e2, Int.cast_one]
+      exact hsq
     · simp [psi, dlt, gProd, hij, Finset.prod_pair hij]
 
 /-- A `±1`-valued `c + ∑ u_i χ (z - a_i)` off `A` is `0 + (one character)` or the constant `±1`. -/
@@ -380,6 +383,10 @@ theorem paley_run (a : Fin s ↪ F) (B : ℤ) (hW : WeilBound a B)
     rcases mul_eq_zero.mp this with h' | h'
     · left; linarith
     · right; linarith
+
+lemma WeilBound.mono {a : Fin s ↪ F} {B B' : ℤ} (h : WeilBound a B) (hBB : B ≤ B') :
+    WeilBound a B' :=
+  fun S hS S' hS' hne => (h S hS S' hS' hne).trans hBB
 
 end Weil
 
