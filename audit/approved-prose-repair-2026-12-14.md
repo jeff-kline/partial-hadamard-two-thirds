@@ -14,3 +14,9 @@ Finally, the arrays are maximal: no further $\pm1$ row is orthogonal to all thei
 ## Credit revision approved 14 December 2026 (late)
 
 After reading Verheiden (1978) in full and the Beder and Bulutoglu–Kaziska previews, the author approved ("approved"): the abstract sentence "This bears on Beder's question of which numbers of rows a maximal array can have."; in *What is new*, "Verheiden proved that every set of $n-7$ orthogonal rows extends to a Hadamard matrix, and Diakin's maximal $28\times36$ array shows explicitly that $n-8$ rows need not. Beder asked which numbers of rows a maximal array of length $n$ can have; Bulutoglu and Kaziska tabulated the sizes they found for $n\le64$."; the maximality bullet's "which keeps an array maximal by a lemma of Bulutoglu and Kaziska"; and "the tensoring lemma is Bulutoglu and Kaziska's" in the not-new list.
+
+## GitHub About and topics, approved 14 December 2026
+
+About: "Partial Hadamard matrices with deficit near n^{2/3}: improves Young's n − O(n^{3/4}) to n − n^{2/3}(log n)^ε, shows that 2/3 is the limit of his construction, and proves the arrays maximal, with many maximal sizes and a growing cost to repair them."
+
+Topics: analytic-number-theory, character-sums, combinatorics, experimental-mathematics, hadamard-matrices, mathematics, partial-hadamard-matrices. Repository made public the same day at commit 54e2853.
