@@ -20,3 +20,10 @@ After reading Verheiden (1978) in full and the Beder and Bulutoglu–Kaziska pre
 About: "Partial Hadamard matrices with deficit near n^{2/3}: improves Young's n − O(n^{3/4}) to n − n^{2/3}(log n)^ε, shows that 2/3 is the limit of his construction, and proves the arrays maximal, with many maximal sizes and a growing cost to repair them."
 
 Topics: analytic-number-theory, character-sums, combinatorics, experimental-mathematics, hadamard-matrices, mathematics, partial-hadamard-matrices. Repository made public the same day at commit 54e2853.
+
+## Approved 14 December 2026 (after the reviewer's note on the repair result)
+
+- About: "Partial Hadamard matrices with deficit near n^{2/3}: improves Young's n − O(n^{3/4}), shows that 2/3 is the limit of his construction, and builds maximal arrays that cannot gain a row until about n^{1/12} rows are deleted, although larger arrays exist at the same length." (applied on GitHub the same day)
+- Abstract and README, last sentence: "When $n\equiv4\pmod 8$, these arrays cannot gain a row until at least $n^{1/12}(\log n)^{-\varepsilon/4}/4$ of their rows are deleted, although larger orthogonal arrays exist at the same length; the proof uses Weil's bound for character sums."
+- Section 7.1: the one-row certificate of maximality for $E$ replaces the description of the search; README bullet "whose maximality has a short certificate".
+- The author asked not to tag yet: the abstract is to be reviewed again.

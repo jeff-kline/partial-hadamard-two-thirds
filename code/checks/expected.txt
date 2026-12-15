@@ -1,3 +1,4 @@
 18 x 32 array: all 153 row pairs orthogonal.
+Certificate: c^T E/16 has 14 nonzero entries, absolute values sum 1702, no subset sums to 851.
 Compared 65536 low halves with 65536 high halves: no orthogonal sign row exists.
 Positive control (high halves copied from low halves): 65536 high halves complete a row.
