@@ -35,8 +35,8 @@ Every result is proved on paper. The $18\times32$ array of Section 7.1 has a sho
 | Result | Proof in the paper | Formalized in Lean 4 |
 |---|---|---|
 | Theorem 1 (deficit at most $n^{2/3}(\log n)^\varepsilon$; two thirds is the limit of Young's two-block construction) | yes | no |
-| Corollary 2 (many sizes of maximal arrays) | yes | no |
-| Theorem 3 (deleting a few rows does not help) | yes | no |
+| Corollary 2 (many sizes of maximal arrays) | yes | partial: steps of the proof (see below) |
+| Theorem 3 (deleting a few rows does not help) | yes | partial: an abstract form of the argument of Section 6 (see below) |
 
 Lean checks the finite steps of the proofs of Corollary 2 and Theorem 3: the maximality criterion for an abstract core, that tensoring and row replacement keep an array maximal, that the $18\times32$ array is orthogonal and maximal, and an abstract form of the row-deletion argument. Formalizing the rest (Young's construction with Kolpakov's packets and the fact that its arrays meet the hypotheses of these steps, the limit of Young's construction stated in Theorem 1, Weil's bound when more than two rows are deleted, and the prime estimates and counting of sizes behind Theorem 1, Corollary 2 and Theorem 3) would take a much larger formalization, which was outside the budget for this release.
 
