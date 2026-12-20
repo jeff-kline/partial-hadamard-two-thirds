@@ -38,7 +38,9 @@ Every result is proved on paper. The $18\times32$ array of Section 7.1 has a sho
 | Corollary 2 (many sizes of maximal arrays) | yes | no |
 | Theorem 3 (deleting a few rows does not help) | yes | no |
 
-Every Lean entry in the table is "no" because the formalization checks steps inside the proofs, not the numbered results themselves. Process-separated AI reviews checked the proofs and the certificate; they are not independent expert peer review, and no independent human expert has examined the proofs. [Audit ledger](audit/LEDGER.md)
+Lean checks the finite steps of the proofs of Corollary 2 and Theorem 3: the maximality criterion for an abstract core, that tensoring and row replacement keep an array maximal, that the $18\times32$ array is orthogonal and maximal, and an abstract form of the row-deletion argument. Formalizing the rest (Young's construction with Kolpakov's packets and the fact that its arrays meet the hypotheses of these steps, the limit of Young's construction stated in Theorem 1, Weil's bound when more than two rows are deleted, and the prime estimates and counting of sizes behind Theorem 1, Corollary 2 and Theorem 3) would take a much larger formalization, which was outside the budget for this release.
+
+Process-separated AI reviews checked the proofs and the certificate; they are not independent expert peer review, and no independent human expert has examined the proofs. [Audit ledger](audit/LEDGER.md)
 
 A Lean 4 formalization in [`lean/`](lean/) uses Mathlib and no other formalization. It has no unproved steps (no `sorry`), and the 20 theorems and lemmas listed in [`lean/PartialHadAudit.lean`](lean/PartialHadAudit.lean) depend only on Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 
